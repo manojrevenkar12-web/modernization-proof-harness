@@ -50,8 +50,11 @@ write never happens unless something crashes. Faults no gate caught: {{never}}.
 
 {{ablation_table}}
 
-Without failure injection, {{crash_esc}} faults a sample escape: a posting that writes the payment and crashes before
-the balances is invisible to every other test. Without the agent's fix loop, people spend {{fix_hours}} more hours.
+Failure injection is the only gate that sees a posting written without a transaction (the payment saved, the process
+dead before the balances); turning it off changes faults reaching production by {{crash_esc}} a sample here, because
+that depends on whether the converter made that fault at all. On the held-out estates it never did, so the
+pre-registered claim about crash tests failed; see [the held-out log](docs/HELDOUT_LOG.md). Without the agent's fix
+loop, people spend {{fix_hours}} more hours.
 
 ### Data model
 

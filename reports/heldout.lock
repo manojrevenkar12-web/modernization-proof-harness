@@ -1,0 +1,28 @@
+{
+ "locked_at": "2026-12-06T19:24:30+00:00",
+ "report": "2459621aefda781480a5680f13cbda6b35795fac8eac675a179bf5a280f0192b",
+ "decision_files": {
+  "configs/world.yml": "eae3f7810bf826695e5cba4d827d5099aeac5a5756c5ffb665e8361df43a9447",
+  "configs/lab.yml": "696a98844603e1878ff7a1ab91671c84b348021dbe45f15081e64336e58d74f8",
+  "configs/evals.yml": "88509d4da7b4c6af24c0c65a156470f2dddf0ded1e989b4fb7295b2c158bec73",
+  "configs/agent.yml": "6d921f81a53ce79730f862cb389ee993fc70c5c0408feeb67e165f6773b8d222",
+  "legacy/sql/01_schema.sql": "bba6bd5bb606de16500bda3dd1fdaac1156cec91211a8ce1e158a159e56a4220",
+  "legacy/sql/02_procedures.sql": "fe22744ccc7874f5af033241cbb48f01c102644ee6fe7688f85d039a475360b0",
+  "legacy/sql/03_heldout_procedures.sql": "41735f1e0d2e69b4b665b1270c13c83044b075a0e6e0f053e25ee305c2f867e9",
+  "src/mph/__init__.py": "9e601754e45c7dccd46489d82e88e7f60c70bf11adde8d4ab1d11fd88a4fee84",
+  "src/mph/config.py": "cfef5506588015978294a137afff308407942882324592cce8f28b7f82532268",
+  "src/mph/harness/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/mph/harness/analyze.py": "60510e79d2ab0ef5756c91cce8c89348ef62509a0f363cbfb9a7a4c65c4f0a28",
+  "src/mph/harness/compare.py": "f54cc8b73141d2cbc92f89a95bfe69f0409c51054ed69e0aa5d86079605d2966",
+  "src/mph/harness/testgen.py": "c3d56962ff2a36accadff0173c2309ec19c7d7cbea256b53f09f80e5efa7abef",
+  "src/mph/lab/sim.py": "99d7b0a8afb75bf507b3684424cf0b6a02aa10ed3f0f5971b638187f8ce6b11c",
+  "src/mph/lab/study.py": "23c588845c7501a96d057c87162596d304b854deb5395e3b37d025a4eb8922e6",
+  "src/mph/legacy/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/mph/legacy/pg.py": "4a97a59fbde685424c4b1e650df5ec207eec1dc589cfbc72353ec779c7282686",
+  "src/mph/modern/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/mph/modern/modelling.py": "508ad3d441d9717044d8b5daecb9e70c745cfedf1acd073ae2a9d6847fcbdc43",
+  "src/mph/modern/payments.py": "40862e2dbfa3e63b48696aaec6102e221a4d8a6810200a8b37953ad0999829b6",
+  "src/mph/paths.py": "05d8b8c050bb9b2ffa62ca95bd4cb81abf53a88b002696a1109c53c64dfe47e5",
+  "src/mph/world.py": "d2b09a783c1e0e72b6a0562e9386db67d693b6ca995d836976ac5d6f4f2f1885"
+ }
+}

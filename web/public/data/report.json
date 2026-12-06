@@ -1,5 +1,5 @@
 {
- "primary": "dev",
+ "primary": "heldout",
  "dev": {
   "split": "dev",
   "seeds": [
@@ -1586,7 +1586,1656 @@
    "crash.dormant_accounts": 0
   }
  },
- "heldout": null,
+ "heldout": {
+  "split": "heldout",
+  "seeds": [
+   101,
+   102,
+   103,
+   104,
+   105
+  ],
+  "designs": {
+   "manual_rewrite": {
+    "faults_injected": {
+     "mean": 3.6,
+     "lo": 2.184285223017728,
+     "hi": 5.015714776982272,
+     "n": 5
+    },
+    "faults_escaped": {
+     "mean": 1.4,
+     "lo": -0.015714776982272083,
+     "hi": 2.815714776982272,
+     "n": 5
+    },
+    "incident_faults": {
+     "mean": 0.4,
+     "lo": -0.28008738065825567,
+     "hi": 1.0800873806582558,
+     "n": 5
+    },
+    "latent_faults": {
+     "mean": 1.0,
+     "lo": 0.1220109669149172,
+     "hi": 1.8779890330850828,
+     "n": 5
+    },
+    "wrong_results_after": {
+     "mean": 10.4,
+     "lo": -15.787044023273163,
+     "hi": 36.587044023273165,
+     "n": 5
+    },
+    "procs_clean": {
+     "mean": 9.6,
+     "lo": 8.184285223017728,
+     "hi": 11.015714776982271,
+     "n": 5
+    },
+    "procs": {
+     "mean": 11.0,
+     "lo": 11.0,
+     "hi": 11.0,
+     "n": 5
+    },
+    "clean_share": {
+     "mean": 0.8727272727272728,
+     "lo": 0.744025929365248,
+     "hi": 1.0014286160892976,
+     "n": 5
+    },
+    "caught_review": {
+     "mean": 1.4,
+     "lo": 0.28942195792088277,
+     "hi": 2.510578042079117,
+     "n": 5
+    },
+    "caught_tests_agent": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "caught_tests_human": {
+     "mean": 0.8,
+     "lo": -0.23885063368356763,
+     "hi": 1.8388506336835677,
+     "n": 5
+    },
+    "caught_dual_run": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "regressions": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "escalated": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "hours_to_cutover": {
+     "mean": 54.69200000000001,
+     "lo": 53.30377744740111,
+     "hi": 56.080222552598904,
+     "n": 5
+    },
+    "hours_incidents": {
+     "mean": 3.2,
+     "lo": -2.2406990452660454,
+     "hi": 8.640699045266047,
+     "n": 5
+    },
+    "hours_total": {
+     "mean": 57.89200000000001,
+     "lo": 52.85598470822799,
+     "hi": 62.92801529177203,
+     "n": 5
+    },
+    "llm_eur": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "cost_eur": {
+     "mean": 5499.740000000001,
+     "lo": 5021.3185472816585,
+     "hi": 5978.161452718343,
+     "n": 5
+    }
+   },
+   "ai_alone": {
+    "faults_injected": {
+     "mean": 7.2,
+     "lo": 5.159737858025233,
+     "hi": 9.240262141974767,
+     "n": 5
+    },
+    "faults_escaped": {
+     "mean": 6.4,
+     "lo": 4.516923311651562,
+     "hi": 8.283076688348439,
+     "n": 5
+    },
+    "incident_faults": {
+     "mean": 4.2,
+     "lo": 2.3583146670080186,
+     "hi": 6.041685332991982,
+     "n": 5
+    },
+    "latent_faults": {
+     "mean": 2.2,
+     "lo": 0.5810682152912969,
+     "hi": 3.8189317847087034,
+     "n": 5
+    },
+    "wrong_results_after": {
+     "mean": 168.2,
+     "lo": 5.714139377882589,
+     "hi": 330.6858606221174,
+     "n": 5
+    },
+    "procs_clean": {
+     "mean": 6.4,
+     "lo": 4.984285223017729,
+     "hi": 7.815714776982272,
+     "n": 5
+    },
+    "procs": {
+     "mean": 11.0,
+     "lo": 11.0,
+     "hi": 11.0,
+     "n": 5
+    },
+    "clean_share": {
+     "mean": 0.5818181818181818,
+     "lo": 0.453116838456157,
+     "hi": 0.7105195251802066,
+     "n": 5
+    },
+    "caught_review": {
+     "mean": 0.8,
+     "lo": -0.8189317847087034,
+     "hi": 2.4189317847087035,
+     "n": 5
+    },
+    "caught_tests_agent": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "caught_tests_human": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "caught_dual_run": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "regressions": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "escalated": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "hours_to_cutover": {
+     "mean": 4.75,
+     "lo": 0.7026705382282419,
+     "hi": 8.797329461771758,
+     "n": 5
+    },
+    "hours_incidents": {
+     "mean": 33.6,
+     "lo": 18.86651733606415,
+     "hi": 48.333482663935854,
+     "n": 5
+    },
+    "hours_total": {
+     "mean": 38.35,
+     "lo": 22.97014804526732,
+     "hi": 53.72985195473268,
+     "n": 5
+    },
+    "llm_eur": {
+     "mean": 0.14256,
+     "lo": 0.14256,
+     "hi": 0.14256,
+     "n": 5
+    },
+    "cost_eur": {
+     "mean": 3643.3925600000002,
+     "lo": 2182.306624300395,
+     "hi": 5104.478495699605,
+     "n": 5
+    }
+   },
+   "harness": {
+    "faults_injected": {
+     "mean": 7.2,
+     "lo": 5.159737858025233,
+     "hi": 9.240262141974767,
+     "n": 5
+    },
+    "faults_escaped": {
+     "mean": 0.2,
+     "lo": -0.3552890210395588,
+     "hi": 0.7552890210395589,
+     "n": 5
+    },
+    "incident_faults": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "latent_faults": {
+     "mean": 0.2,
+     "lo": -0.3552890210395588,
+     "hi": 0.7552890210395589,
+     "n": 5
+    },
+    "wrong_results_after": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "procs_clean": {
+     "mean": 10.8,
+     "lo": 10.244710978960443,
+     "hi": 11.355289021039559,
+     "n": 5
+    },
+    "procs": {
+     "mean": 11.0,
+     "lo": 11.0,
+     "hi": 11.0,
+     "n": 5
+    },
+    "clean_share": {
+     "mean": 0.9818181818181818,
+     "lo": 0.9313373617236764,
+     "hi": 1.0322990019126872,
+     "n": 5
+    },
+    "caught_review": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "caught_tests_agent": {
+     "mean": 7.4,
+     "lo": 4.825230732070924,
+     "hi": 9.974769267929076,
+     "n": 5
+    },
+    "caught_tests_human": {
+     "mean": 0.4,
+     "lo": -0.7105780420791176,
+     "hi": 1.5105780420791177,
+     "n": 5
+    },
+    "caught_dual_run": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "regressions": {
+     "mean": 0.8,
+     "lo": -0.8189317847087034,
+     "hi": 2.4189317847087035,
+     "n": 5
+    },
+    "escalated": {
+     "mean": 0.4,
+     "lo": -0.7105780420791176,
+     "hi": 1.5105780420791177,
+     "n": 5
+    },
+    "hours_to_cutover": {
+     "mean": 6.390000000000001,
+     "lo": 3.613554894802207,
+     "hi": 9.166445105197795,
+     "n": 5
+    },
+    "hours_incidents": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "hours_total": {
+     "mean": 6.390000000000001,
+     "lo": 3.613554894802207,
+     "hi": 9.166445105197795,
+     "n": 5
+    },
+    "llm_eur": {
+     "mean": 0.50256,
+     "lo": 0.33832206571050344,
+     "hi": 0.6667979342894965,
+     "n": 5
+    },
+    "cost_eur": {
+     "mean": 607.5525600000001,
+     "lo": 343.69029079954726,
+     "hi": 871.4148292004529,
+     "n": 5
+    }
+   },
+   "harness_random_tests_only": {
+    "faults_injected": {
+     "mean": 7.2,
+     "lo": 5.159737858025233,
+     "hi": 9.240262141974767,
+     "n": 5
+    },
+    "faults_escaped": {
+     "mean": 1.2,
+     "lo": 0.16114936631643229,
+     "hi": 2.2388506336835676,
+     "n": 5
+    },
+    "incident_faults": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "latent_faults": {
+     "mean": 1.2,
+     "lo": 0.16114936631643229,
+     "hi": 2.2388506336835676,
+     "n": 5
+    },
+    "wrong_results_after": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "procs_clean": {
+     "mean": 9.8,
+     "lo": 8.761149366316433,
+     "hi": 10.838850633683569,
+     "n": 5
+    },
+    "procs": {
+     "mean": 11.0,
+     "lo": 11.0,
+     "hi": 11.0,
+     "n": 5
+    },
+    "clean_share": {
+     "mean": 0.8909090909090909,
+     "lo": 0.7964681242105848,
+     "hi": 0.985350057607597,
+     "n": 5
+    },
+    "caught_review": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "caught_tests_agent": {
+     "mean": 3.8,
+     "lo": 2.1810682152912966,
+     "hi": 5.418931784708703,
+     "n": 5
+    },
+    "caught_tests_human": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "caught_dual_run": {
+     "mean": 2.4,
+     "lo": 0.9842852230177279,
+     "hi": 3.815714776982272,
+     "n": 5
+    },
+    "regressions": {
+     "mean": 0.2,
+     "lo": -0.3552890210395588,
+     "hi": 0.7552890210395589,
+     "n": 5
+    },
+    "escalated": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "hours_to_cutover": {
+     "mean": 12.59,
+     "lo": 8.342855669053185,
+     "hi": 16.837144330946813,
+     "n": 5
+    },
+    "hours_incidents": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "hours_total": {
+     "mean": 12.59,
+     "lo": 8.342855669053185,
+     "hi": 16.837144330946813,
+     "n": 5
+    },
+    "llm_eur": {
+     "mean": 0.32976000000000005,
+     "lo": 0.23815245702629873,
+     "hi": 0.4213675429737014,
+     "n": 5
+    },
+    "cost_eur": {
+     "mean": 1196.3797599999998,
+     "lo": 792.9245614912063,
+     "hi": 1599.8349585087933,
+     "n": 5
+    }
+   },
+   "harness_boundary_only": {
+    "faults_injected": {
+     "mean": 7.2,
+     "lo": 5.159737858025233,
+     "hi": 9.240262141974767,
+     "n": 5
+    },
+    "faults_escaped": {
+     "mean": 0.2,
+     "lo": -0.3552890210395588,
+     "hi": 0.7552890210395589,
+     "n": 5
+    },
+    "incident_faults": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "latent_faults": {
+     "mean": 0.2,
+     "lo": -0.3552890210395588,
+     "hi": 0.7552890210395589,
+     "n": 5
+    },
+    "wrong_results_after": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "procs_clean": {
+     "mean": 10.8,
+     "lo": 10.244710978960443,
+     "hi": 11.355289021039559,
+     "n": 5
+    },
+    "procs": {
+     "mean": 11.0,
+     "lo": 11.0,
+     "hi": 11.0,
+     "n": 5
+    },
+    "clean_share": {
+     "mean": 0.9818181818181818,
+     "lo": 0.9313373617236764,
+     "hi": 1.0322990019126872,
+     "n": 5
+    },
+    "caught_review": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "caught_tests_agent": {
+     "mean": 6.8,
+     "lo": 4.578843915841766,
+     "hi": 9.021156084158234,
+     "n": 5
+    },
+    "caught_tests_human": {
+     "mean": 0.4,
+     "lo": -0.28008738065825567,
+     "hi": 1.0800873806582558,
+     "n": 5
+    },
+    "caught_dual_run": {
+     "mean": 0.6,
+     "lo": -0.08008738065825571,
+     "hi": 1.2800873806582556,
+     "n": 5
+    },
+    "regressions": {
+     "mean": 0.8,
+     "lo": -0.8189317847087034,
+     "hi": 2.4189317847087035,
+     "n": 5
+    },
+    "escalated": {
+     "mean": 0.4,
+     "lo": -0.28008738065825567,
+     "hi": 1.0800873806582558,
+     "n": 5
+    },
+    "hours_to_cutover": {
+     "mean": 8.190000000000001,
+     "lo": 4.772603206445318,
+     "hi": 11.607396793554685,
+     "n": 5
+    },
+    "hours_incidents": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "hours_total": {
+     "mean": 8.190000000000001,
+     "lo": 4.772603206445318,
+     "hi": 11.607396793554685,
+     "n": 5
+    },
+    "llm_eur": {
+     "mean": 0.47375999999999996,
+     "lo": 0.3381784784389124,
+     "hi": 0.6093415215610876,
+     "n": 5
+    },
+    "cost_eur": {
+     "mean": 778.52376,
+     "lo": 453.7484392028687,
+     "hi": 1103.2990807971314,
+     "n": 5
+    }
+   },
+   "harness_no_crash_tests": {
+    "faults_injected": {
+     "mean": 7.2,
+     "lo": 5.159737858025233,
+     "hi": 9.240262141974767,
+     "n": 5
+    },
+    "faults_escaped": {
+     "mean": 0.2,
+     "lo": -0.3552890210395588,
+     "hi": 0.7552890210395589,
+     "n": 5
+    },
+    "incident_faults": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "latent_faults": {
+     "mean": 0.2,
+     "lo": -0.3552890210395588,
+     "hi": 0.7552890210395589,
+     "n": 5
+    },
+    "wrong_results_after": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "procs_clean": {
+     "mean": 10.8,
+     "lo": 10.244710978960443,
+     "hi": 11.355289021039559,
+     "n": 5
+    },
+    "procs": {
+     "mean": 11.0,
+     "lo": 11.0,
+     "hi": 11.0,
+     "n": 5
+    },
+    "clean_share": {
+     "mean": 0.9818181818181818,
+     "lo": 0.9313373617236764,
+     "hi": 1.0322990019126872,
+     "n": 5
+    },
+    "caught_review": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "caught_tests_agent": {
+     "mean": 7.4,
+     "lo": 4.825230732070924,
+     "hi": 9.974769267929076,
+     "n": 5
+    },
+    "caught_tests_human": {
+     "mean": 0.4,
+     "lo": -0.7105780420791176,
+     "hi": 1.5105780420791177,
+     "n": 5
+    },
+    "caught_dual_run": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "regressions": {
+     "mean": 0.8,
+     "lo": -0.8189317847087034,
+     "hi": 2.4189317847087035,
+     "n": 5
+    },
+    "escalated": {
+     "mean": 0.4,
+     "lo": -0.7105780420791176,
+     "hi": 1.5105780420791177,
+     "n": 5
+    },
+    "hours_to_cutover": {
+     "mean": 6.390000000000001,
+     "lo": 3.613554894802207,
+     "hi": 9.166445105197795,
+     "n": 5
+    },
+    "hours_incidents": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "hours_total": {
+     "mean": 6.390000000000001,
+     "lo": 3.613554894802207,
+     "hi": 9.166445105197795,
+     "n": 5
+    },
+    "llm_eur": {
+     "mean": 0.50256,
+     "lo": 0.33832206571050344,
+     "hi": 0.6667979342894965,
+     "n": 5
+    },
+    "cost_eur": {
+     "mean": 607.5525600000001,
+     "lo": 343.69029079954726,
+     "hi": 871.4148292004529,
+     "n": 5
+    }
+   },
+   "harness_no_fix_loop": {
+    "faults_injected": {
+     "mean": 7.2,
+     "lo": 5.159737858025233,
+     "hi": 9.240262141974767,
+     "n": 5
+    },
+    "faults_escaped": {
+     "mean": 0.2,
+     "lo": -0.3552890210395588,
+     "hi": 0.7552890210395589,
+     "n": 5
+    },
+    "incident_faults": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "latent_faults": {
+     "mean": 0.2,
+     "lo": -0.3552890210395588,
+     "hi": 0.7552890210395589,
+     "n": 5
+    },
+    "wrong_results_after": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "procs_clean": {
+     "mean": 10.8,
+     "lo": 10.244710978960443,
+     "hi": 11.355289021039559,
+     "n": 5
+    },
+    "procs": {
+     "mean": 11.0,
+     "lo": 11.0,
+     "hi": 11.0,
+     "n": 5
+    },
+    "clean_share": {
+     "mean": 0.9818181818181818,
+     "lo": 0.9313373617236764,
+     "hi": 1.0322990019126872,
+     "n": 5
+    },
+    "caught_review": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "caught_tests_agent": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "caught_tests_human": {
+     "mean": 7.0,
+     "lo": 5.036756838522443,
+     "hi": 8.963243161477557,
+     "n": 5
+    },
+    "caught_dual_run": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "regressions": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "escalated": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "hours_to_cutover": {
+     "mean": 20.25,
+     "lo": 15.341892096306108,
+     "hi": 25.158107903693892,
+     "n": 5
+    },
+    "hours_incidents": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "hours_total": {
+     "mean": 20.25,
+     "lo": 15.341892096306108,
+     "hi": 25.158107903693892,
+     "n": 5
+    },
+    "llm_eur": {
+     "mean": 0.14256,
+     "lo": 0.14256,
+     "hi": 0.14256,
+     "n": 5
+    },
+    "cost_eur": {
+     "mean": 1923.8925599999998,
+     "lo": 1457.6223091490801,
+     "hi": 2390.1628108509194,
+     "n": 5
+    }
+   },
+   "harness_no_dual_run": {
+    "faults_injected": {
+     "mean": 7.2,
+     "lo": 5.159737858025233,
+     "hi": 9.240262141974767,
+     "n": 5
+    },
+    "faults_escaped": {
+     "mean": 0.2,
+     "lo": -0.3552890210395588,
+     "hi": 0.7552890210395589,
+     "n": 5
+    },
+    "incident_faults": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "latent_faults": {
+     "mean": 0.2,
+     "lo": -0.3552890210395588,
+     "hi": 0.7552890210395589,
+     "n": 5
+    },
+    "wrong_results_after": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "procs_clean": {
+     "mean": 10.8,
+     "lo": 10.244710978960443,
+     "hi": 11.355289021039559,
+     "n": 5
+    },
+    "procs": {
+     "mean": 11.0,
+     "lo": 11.0,
+     "hi": 11.0,
+     "n": 5
+    },
+    "clean_share": {
+     "mean": 0.9818181818181818,
+     "lo": 0.9313373617236764,
+     "hi": 1.0322990019126872,
+     "n": 5
+    },
+    "caught_review": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "caught_tests_agent": {
+     "mean": 7.4,
+     "lo": 4.825230732070924,
+     "hi": 9.974769267929076,
+     "n": 5
+    },
+    "caught_tests_human": {
+     "mean": 0.4,
+     "lo": -0.7105780420791176,
+     "hi": 1.5105780420791177,
+     "n": 5
+    },
+    "caught_dual_run": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "regressions": {
+     "mean": 0.8,
+     "lo": -0.8189317847087034,
+     "hi": 2.4189317847087035,
+     "n": 5
+    },
+    "escalated": {
+     "mean": 0.4,
+     "lo": -0.7105780420791176,
+     "hi": 1.5105780420791177,
+     "n": 5
+    },
+    "hours_to_cutover": {
+     "mean": 6.390000000000001,
+     "lo": 3.613554894802207,
+     "hi": 9.166445105197795,
+     "n": 5
+    },
+    "hours_incidents": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "hours_total": {
+     "mean": 6.390000000000001,
+     "lo": 3.613554894802207,
+     "hi": 9.166445105197795,
+     "n": 5
+    },
+    "llm_eur": {
+     "mean": 0.50256,
+     "lo": 0.33832206571050344,
+     "hi": 0.6667979342894965,
+     "n": 5
+    },
+    "cost_eur": {
+     "mean": 607.5525600000001,
+     "lo": 343.69029079954726,
+     "hi": 871.4148292004529,
+     "n": 5
+    }
+   }
+  },
+  "paired": {
+   "faults_escaped_vs_manual_rewrite": {
+    "mean": -1.2,
+    "lo": -3.0416853329919817,
+    "hi": 0.6416853329919816,
+    "n": 5
+   },
+   "incident_faults_vs_manual_rewrite": {
+    "mean": -0.4,
+    "lo": -1.0800873806582558,
+    "hi": 0.28008738065825567,
+    "n": 5
+   },
+   "wrong_results_after_vs_manual_rewrite": {
+    "mean": -10.4,
+    "lo": -36.587044023273165,
+    "hi": 15.787044023273163,
+    "n": 5
+   },
+   "hours_to_cutover_vs_manual_rewrite": {
+    "mean": -48.30200000000001,
+    "lo": -51.702436903291286,
+    "hi": -44.90156309670873,
+    "n": 5
+   },
+   "hours_total_vs_manual_rewrite": {
+    "mean": -51.50200000000001,
+    "lo": -55.563589034289215,
+    "hi": -47.440410965710804,
+    "n": 5
+   },
+   "cost_eur_vs_manual_rewrite": {
+    "mean": -4892.187440000001,
+    "lo": -5278.134077464334,
+    "hi": -4506.240802535667,
+    "n": 5
+   },
+   "clean_share_vs_manual_rewrite": {
+    "mean": 0.10909090909090909,
+    "lo": -0.05833503027199834,
+    "hi": 0.2765168484538165,
+    "n": 5
+   },
+   "escalated_vs_manual_rewrite": {
+    "mean": 0.4,
+    "lo": -0.7105780420791176,
+    "hi": 1.5105780420791177,
+    "n": 5
+   },
+   "caught_dual_run_vs_manual_rewrite": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "faults_escaped_vs_ai_alone": {
+    "mean": -6.2,
+    "lo": -7.818931784708703,
+    "hi": -4.581068215291297,
+    "n": 5
+   },
+   "incident_faults_vs_ai_alone": {
+    "mean": -4.2,
+    "lo": -6.041685332991982,
+    "hi": -2.3583146670080186,
+    "n": 5
+   },
+   "wrong_results_after_vs_ai_alone": {
+    "mean": -168.2,
+    "lo": -330.6858606221174,
+    "hi": -5.714139377882589,
+    "n": 5
+   },
+   "hours_to_cutover_vs_ai_alone": {
+    "mean": 1.6400000000000006,
+    "lo": -3.9989866657475996,
+    "hi": 7.278986665747601,
+    "n": 5
+   },
+   "hours_total_vs_ai_alone": {
+    "mean": -31.96,
+    "lo": -45.97623628347408,
+    "hi": -17.94376371652592,
+    "n": 5
+   },
+   "cost_eur_vs_ai_alone": {
+    "mean": -3035.84,
+    "lo": -4367.292862329031,
+    "hi": -1704.3871376709697,
+    "n": 5
+   },
+   "clean_share_vs_ai_alone": {
+    "mean": 0.4,
+    "lo": 0.29903835981098936,
+    "hi": 0.5009616401890107,
+    "n": 5
+   },
+   "escalated_vs_ai_alone": {
+    "mean": 0.4,
+    "lo": -0.7105780420791176,
+    "hi": 1.5105780420791177,
+    "n": 5
+   },
+   "caught_dual_run_vs_ai_alone": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_random_tests_only.faults_escaped": {
+    "mean": 1.0,
+    "lo": 0.1220109669149172,
+    "hi": 1.8779890330850828,
+    "n": 5
+   },
+   "harness_random_tests_only.incident_faults": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_random_tests_only.wrong_results_after": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_random_tests_only.hours_to_cutover": {
+    "mean": 6.2,
+    "lo": 3.508136597662099,
+    "hi": 8.8918634023379,
+    "n": 5
+   },
+   "harness_random_tests_only.hours_total": {
+    "mean": 6.2,
+    "lo": 3.508136597662099,
+    "hi": 8.8918634023379,
+    "n": 5
+   },
+   "harness_random_tests_only.cost_eur": {
+    "mean": 588.8271999999998,
+    "lo": 333.14758151848764,
+    "hi": 844.506818481512,
+    "n": 5
+   },
+   "harness_random_tests_only.clean_share": {
+    "mean": -0.0909090909090909,
+    "lo": -0.1707262757350075,
+    "hi": -0.011091906083174286,
+    "n": 5
+   },
+   "harness_random_tests_only.escalated": {
+    "mean": -0.4,
+    "lo": -1.5105780420791177,
+    "hi": 0.7105780420791176,
+    "n": 5
+   },
+   "harness_random_tests_only.caught_dual_run": {
+    "mean": 2.4,
+    "lo": 0.9842852230177279,
+    "hi": 3.815714776982272,
+    "n": 5
+   },
+   "harness_boundary_only.faults_escaped": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_boundary_only.incident_faults": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_boundary_only.wrong_results_after": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_boundary_only.hours_to_cutover": {
+    "mean": 1.8,
+    "lo": -1.1967606255481862,
+    "hi": 4.7967606255481865,
+    "n": 5
+   },
+   "harness_boundary_only.hours_total": {
+    "mean": 1.8,
+    "lo": -1.1967606255481862,
+    "hi": 4.7967606255481865,
+    "n": 5
+   },
+   "harness_boundary_only.cost_eur": {
+    "mean": 170.97119999999995,
+    "lo": -113.68725950401199,
+    "hi": 455.6296595040119,
+    "n": 5
+   },
+   "harness_boundary_only.clean_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_boundary_only.escalated": {
+    "mean": 0.0,
+    "lo": -0.8779890330850828,
+    "hi": 0.8779890330850828,
+    "n": 5
+   },
+   "harness_boundary_only.caught_dual_run": {
+    "mean": 0.6,
+    "lo": -0.08008738065825571,
+    "hi": 1.2800873806582556,
+    "n": 5
+   },
+   "harness_no_crash_tests.faults_escaped": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_crash_tests.incident_faults": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_crash_tests.wrong_results_after": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_crash_tests.hours_to_cutover": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_crash_tests.hours_total": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_crash_tests.cost_eur": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_crash_tests.clean_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_crash_tests.escalated": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_crash_tests.caught_dual_run": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_fix_loop.faults_escaped": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_fix_loop.incident_faults": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_fix_loop.wrong_results_after": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_fix_loop.hours_to_cutover": {
+    "mean": 13.86,
+    "lo": 9.152308279128903,
+    "hi": 18.567691720871096,
+    "n": 5
+   },
+   "harness_no_fix_loop.hours_total": {
+    "mean": 13.86,
+    "lo": 9.152308279128903,
+    "hi": 18.567691720871096,
+    "n": 5
+   },
+   "harness_no_fix_loop.cost_eur": {
+    "mean": 1316.3399999999997,
+    "lo": 869.1976878287619,
+    "hi": 1763.4823121712375,
+    "n": 5
+   },
+   "harness_no_fix_loop.clean_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_fix_loop.escalated": {
+    "mean": -0.4,
+    "lo": -1.5105780420791177,
+    "hi": 0.7105780420791176,
+    "n": 5
+   },
+   "harness_no_fix_loop.caught_dual_run": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_dual_run.faults_escaped": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_dual_run.incident_faults": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_dual_run.wrong_results_after": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_dual_run.hours_to_cutover": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_dual_run.hours_total": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_dual_run.cost_eur": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_dual_run.clean_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_dual_run.escalated": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "harness_no_dual_run.caught_dual_run": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   }
+  },
+  "power": {
+   "uat": {
+    "mean": 0.4521739130434783,
+    "lo": 0.39062109665294475,
+    "hi": 0.5137267294340119,
+    "n": 5
+   },
+   "random": {
+    "mean": 0.5043478260869565,
+    "lo": 0.47477880953659757,
+    "hi": 0.5339168426373154,
+    "n": 5
+   },
+   "boundary": {
+    "mean": 0.8869565217391304,
+    "lo": 0.8573875051887715,
+    "hi": 0.9165255382894893,
+    "n": 5
+   },
+   "boundary_and_random": {
+    "mean": 0.9391304347826086,
+    "lo": 0.9095614182322496,
+    "hi": 0.9686994513329676,
+    "n": 5
+   },
+   "dual_run": {
+    "mean": 0.7217391304347827,
+    "lo": 0.6734531286052559,
+    "hi": 0.7700251322643095,
+    "n": 5
+   },
+   "all_gates": {
+    "mean": 0.9565217391304348,
+    "lo": 0.9565217391304348,
+    "hi": 0.9565217391304348,
+    "n": 5
+   },
+   "faults_possible": {
+    "mean": 23.0,
+    "lo": 23.0,
+    "hi": 23.0,
+    "n": 5
+   }
+  },
+  "never_caught": {
+   "top_counterparties.unstable_tie_order": 5
+  },
+  "escaped": {
+   "manual_rewrite": {
+    "convert_amount.half_even_rounding": 2,
+    "top_counterparties.unstable_tie_order": 1,
+    "post_payment.non_atomic_writes": 2,
+    "account_statement.end_date_exclusive": 1,
+    "calc_fee.half_even_rounding": 1
+   },
+   "ai_alone": {
+    "calc_fee.half_even_rounding": 3,
+    "calc_fee.tier_boundary": 1,
+    "convert_amount.half_even_rounding": 3,
+    "convert_amount.rate_date_exclusive": 1,
+    "interest_accrual.daily_rounding": 2,
+    "post_payment.fee_not_in_funds_check": 2,
+    "post_payment.whitespace_not_collapsed": 1,
+    "settle_batch.value_date_exclusive": 1,
+    "dormant_accounts.missing_field_as_null": 4,
+    "interest_accrual.act_360": 2,
+    "post_payment.case_sensitive_match": 2,
+    "update_status.no_state_machine": 1,
+    "account_statement.end_date_exclusive": 2,
+    "account_statement.unstable_tie_order": 3,
+    "top_counterparties.reversed_included": 1,
+    "top_counterparties.unstable_tie_order": 1,
+    "dormant_accounts.window_off_by_one": 2
+   },
+   "harness_random_tests_only": {
+    "post_payment.fee_not_in_funds_check": 2,
+    "reverse_payment.window_off_by_one": 1,
+    "account_statement.unstable_tie_order": 1,
+    "top_counterparties.unstable_tie_order": 1,
+    "convert_amount.half_even_rounding": 1
+   },
+   "harness": {
+    "top_counterparties.unstable_tie_order": 1
+   },
+   "harness_boundary_only": {
+    "top_counterparties.unstable_tie_order": 1
+   },
+   "harness_no_crash_tests": {
+    "top_counterparties.unstable_tie_order": 1
+   },
+   "harness_no_fix_loop": {
+    "top_counterparties.unstable_tie_order": 1
+   },
+   "harness_no_dual_run": {
+    "top_counterparties.unstable_tie_order": 1
+   }
+  },
+  "gates": {
+   "calc_fee.tier_boundary": {
+    "random": 0,
+    "uat": 0,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 5,
+    "after_calls": 11.6
+   },
+   "calc_fee.half_even_rounding": {
+    "random": 2,
+    "uat": 0,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 3,
+    "after_calls": 0.4
+   },
+   "convert_amount.half_even_rounding": {
+    "random": 0,
+    "uat": 0,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 2,
+    "after_calls": 1.0
+   },
+   "convert_amount.rate_date_exclusive": {
+    "random": 5,
+    "uat": 5,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 5,
+    "after_calls": 39.8
+   },
+   "post_payment.no_idempotency": {
+    "random": 0,
+    "uat": 0,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 5,
+    "after_calls": 15.6
+   },
+   "post_payment.case_sensitive_match": {
+    "random": 1,
+    "uat": 1,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 5,
+    "after_calls": 224.4
+   },
+   "post_payment.fee_not_in_funds_check": {
+    "random": 0,
+    "uat": 0,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 0,
+    "after_calls": 0.0
+   },
+   "post_payment.non_atomic_writes": {
+    "random": 0,
+    "uat": 0,
+    "boundary": 0,
+    "crash": 5,
+    "dual": 0,
+    "after_calls": 0.0
+   },
+   "post_payment.whitespace_not_collapsed": {
+    "random": 0,
+    "uat": 0,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 5,
+    "after_calls": 98.0
+   },
+   "reverse_payment.window_off_by_one": {
+    "random": 0,
+    "uat": 0,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 0,
+    "after_calls": 0.0
+   },
+   "reverse_payment.fee_not_reversed": {
+    "random": 5,
+    "uat": 5,
+    "boundary": 5,
+    "crash": 5,
+    "dual": 5,
+    "after_calls": 6.8
+   },
+   "update_status.no_state_machine": {
+    "random": 5,
+    "uat": 5,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 5,
+    "after_calls": 74.2
+   },
+   "settle_batch.total_across_currencies": {
+    "random": 5,
+    "uat": 5,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 5,
+    "after_calls": 29.0
+   },
+   "settle_batch.value_date_exclusive": {
+    "random": 5,
+    "uat": 4,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 5,
+    "after_calls": 32.4
+   },
+   "account_statement.unstable_tie_order": {
+    "random": 0,
+    "uat": 0,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 3,
+    "after_calls": 0.8
+   },
+   "account_statement.end_date_exclusive": {
+    "random": 5,
+    "uat": 3,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 5,
+    "after_calls": 41.0
+   },
+   "daily_position.principal_only": {
+    "random": 5,
+    "uat": 5,
+    "boundary": 4,
+    "crash": 0,
+    "dual": 5,
+    "after_calls": 30.0
+   },
+   "dormant_accounts.missing_field_as_null": {
+    "random": 5,
+    "uat": 5,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 5,
+    "after_calls": 1.0
+   },
+   "dormant_accounts.window_off_by_one": {
+    "random": 5,
+    "uat": 4,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 0,
+    "after_calls": 0.0
+   },
+   "interest_accrual.daily_rounding": {
+    "random": 5,
+    "uat": 5,
+    "boundary": 5,
+    "crash": 0,
+    "dual": 5,
+    "after_calls": 9.0
+   },
+   "interest_accrual.act_360": {
+    "random": 5,
+    "uat": 5,
+    "boundary": 0,
+    "crash": 0,
+    "dual": 5,
+    "after_calls": 9.8
+   },
+   "top_counterparties.unstable_tie_order": {
+    "random": 0,
+    "uat": 0,
+    "boundary": 0,
+    "crash": 0,
+    "dual": 0,
+    "after_calls": 0.0
+   },
+   "top_counterparties.reversed_included": {
+    "random": 0,
+    "uat": 0,
+    "boundary": 3,
+    "crash": 0,
+    "dual": 5,
+    "after_calls": 2.4
+   }
+  },
+  "reference_mismatches": 0,
+  "cases": {
+   "random.calc_fee": 24,
+   "uat.calc_fee": 12,
+   "boundary.calc_fee": 144,
+   "crash.calc_fee": 0,
+   "random.convert_amount": 24,
+   "uat.convert_amount": 12,
+   "boundary.convert_amount": 72,
+   "crash.convert_amount": 0,
+   "random.post_payment": 24,
+   "uat.post_payment": 12,
+   "boundary.post_payment": 31,
+   "crash.post_payment": 3,
+   "random.reverse_payment": 24,
+   "uat.reverse_payment": 12,
+   "boundary.reverse_payment": 5,
+   "crash.reverse_payment": 3,
+   "random.update_status": 24,
+   "uat.update_status": 12,
+   "boundary.update_status": 20,
+   "crash.update_status": 0,
+   "random.settle_batch": 24,
+   "uat.settle_batch": 12,
+   "boundary.settle_batch": 3,
+   "crash.settle_batch": 0,
+   "random.account_statement": 24,
+   "uat.account_statement": 12,
+   "boundary.account_statement": 10,
+   "crash.account_statement": 0,
+   "random.daily_position": 24,
+   "uat.daily_position": 12,
+   "boundary.daily_position": 2,
+   "crash.daily_position": 0,
+   "random.dormant_accounts": 24,
+   "uat.dormant_accounts": 12,
+   "boundary.dormant_accounts": 36,
+   "crash.dormant_accounts": 0,
+   "random.interest_accrual": 24,
+   "uat.interest_accrual": 12,
+   "boundary.interest_accrual": 4,
+   "crash.interest_accrual": 0,
+   "random.top_counterparties": 24,
+   "uat.top_counterparties": 12,
+   "boundary.top_counterparties": 4,
+   "crash.top_counterparties": 0
+  }
+ },
  "claims": [
   {
    "id": "reference_is_equivalent",
@@ -1600,7 +3249,7 @@
    "id": "few_faults_escape",
    "owner": "harness",
    "claim": "Fewer than one converter fault a sample reaches production through the harness",
-   "value": 0.0,
+   "value": 0.2,
    "against": 1,
    "passed": true
   },
@@ -1608,7 +3257,7 @@
    "id": "fewer_escapes_than_ai_alone",
    "owner": "harness",
    "claim": "Fewer faults escape than with the AI conversion shipped after a glance (whole interval below zero)",
-   "value": -4.716923311651561,
+   "value": -4.581068215291297,
    "against": 0,
    "passed": true
   },
@@ -1632,7 +3281,7 @@
    "id": "faster_than_manual",
    "owner": "harness",
    "claim": "Engineering hours to cutover are lower than the manual rewrite (whole interval below zero)",
-   "value": -33.39174683158216,
+   "value": -44.90156309670873,
    "against": 0,
    "passed": true
   },
@@ -1640,7 +3289,7 @@
    "id": "cheaper_overall_than_ai_alone",
    "owner": "harness",
    "claim": "Counting incident hours, the harness costs less than shipping the AI conversion after a glance",
-   "value": -2843.9184000000005,
+   "value": -3035.84,
    "against": 0,
    "passed": true
   },
@@ -1648,15 +3297,15 @@
    "id": "boundary_beats_random",
    "owner": "tests",
    "claim": "Cases aimed at what the SQL analysis found expose more of the possible faults than random cases",
-   "value": 0.9666666666666666,
-   "against": 0.4666666666666666,
+   "value": 0.8869565217391304,
+   "against": 0.5043478260869565,
    "passed": true
   },
   {
    "id": "boundary_beats_uat",
    "owner": "tests",
    "claim": "They expose at least half again as many as today's hand-written acceptance tests",
-   "value": 2.175,
+   "value": 1.9615384615384612,
    "against": 1.5,
    "passed": true
   },
@@ -1664,15 +3313,15 @@
    "id": "crash_tests_matter",
    "owner": "tests",
    "claim": "Without failure injection, more faults escape (half-finished writes pass every other test)",
-   "value": 0.6,
+   "value": 0.0,
    "against": 0,
-   "passed": true
+   "passed": false
   },
   {
    "id": "random_alone_is_not_enough",
    "owner": "tests",
    "claim": "With random cases alone, more faults escape",
-   "value": 1.8,
+   "value": 1.0,
    "against": 0,
    "passed": true
   },
@@ -1680,7 +3329,7 @@
    "id": "fix_loop_saves_hours",
    "owner": "agent",
    "claim": "Without the agent's fix loop, people spend more hours to reach cutover",
-   "value": 12.84,
+   "value": 13.86,
    "against": 0,
    "passed": true
   },
@@ -1688,7 +3337,7 @@
    "id": "dual_run_finds_a_third",
    "owner": "dual_run",
    "claim": "A month of dual-run traffic alone would expose at least a third of the possible faults",
-   "value": 0.6444444444444444,
+   "value": 0.7217391304347827,
    "against": 0.33,
    "passed": true
   }
@@ -1863,6 +3512,25 @@
    "features": [
     "date_window",
     "nullable",
+    "status_literals"
+   ]
+  },
+  "interest_accrual": {
+   "lines": 15,
+   "writes": 0,
+   "features": [
+    "date_bounds",
+    "nullable",
+    "rounding"
+   ]
+  },
+  "top_counterparties": {
+   "lines": 9,
+   "writes": 0,
+   "features": [
+    "date_bounds",
+    "grouping",
+    "ordering",
     "status_literals"
    ]
   }
