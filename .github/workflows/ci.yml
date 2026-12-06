@@ -50,7 +50,7 @@ jobs:
         working-directory: java
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: "21"
@@ -66,6 +66,11 @@ jobs:
           MPH_MONGO_URI: mongodb://localhost:27017/?replicaSet=rs0&directConnection=true
           MPH_PG_JDBC: jdbc:postgresql://localhost:5432/postgres?user=postgres&password=postgres
         run: mvn -B -q test
+      - name: The dual run executed every vector (none skipped)
+        run: |
+          f=target/surefire-reports/TEST-io.github.manojrevenkar12.mph.DualRunTest.xml
+          head -2 "$f" | grep -o 'tests="[0-9]*"[^>]*skipped="[0-9]*"' || head -2 "$f"
+          grep -q 'skipped="0"' "$f" && ! grep -q 'tests="0"' "$f"
 
   web:
     runs-on: ubuntu-latest
