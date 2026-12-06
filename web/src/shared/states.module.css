@@ -1,0 +1,7 @@
+.skeleton { display: grid; gap: var(--s-4); padding: var(--s-7) 0; }
+.line, .block { background: linear-gradient(90deg, var(--rule) 0%, var(--sheet) 50%, var(--rule) 100%); background-size: 200% 100%; animation: shimmer 1.4s linear infinite; border-radius: var(--radius); }
+.line { height: 20px; }
+.block { height: 200px; }
+@keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+.panel { margin: var(--s-7) 0; padding: var(--s-6); background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius); max-width: 640px; display: grid; gap: var(--s-3); }
+.button { justify-self: start; border: 0; background: var(--ink); color: var(--sheet); padding: var(--s-2) var(--s-5); border-radius: var(--radius); cursor: pointer; }

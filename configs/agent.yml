@@ -1,0 +1,48 @@
+# How often each converter gets a fault kind wrong, and what people and models cost.
+# These rates are assumptions, not measurements of a particular model or team; the README says so.
+converter:
+  ai:            # an LLM converting a stored procedure from its SQL alone
+    default: 0.30
+    by_fault:
+      half_even_rounding: 0.55        # Python and most languages round half to even; PostgreSQL rounds half away
+      missing_field_as_null: 0.5      # SQL NULL and a missing field are not the same thing in MongoDB
+      non_atomic_writes: 0.45         # several writes without a transaction
+      unstable_tie_order: 0.4
+      tier_boundary: 0.3
+      no_idempotency: 0.2
+  human:         # an engineer rewriting it by hand
+    default: 0.12
+    by_fault:
+      half_even_rounding: 0.3
+      missing_field_as_null: 0.25
+      non_atomic_writes: 0.15
+
+review:          # a code review finding a fault by reading
+  human_catch: 0.35
+  quick_catch: 0.12   # the glance an AI conversion gets when it is accepted as is
+
+fix_loop:        # the agent re-converting after a failing characterisation test
+  max_iterations: 3
+  fix_rate: 0.7       # a failing fault is fixed in one iteration
+  regression: 0.1     # a fix introduces another fault kind the procedure can have
+
+tests:
+  random_cases: 24          # per procedure: random inputs
+  uat_cases: 12             # today's hand-written acceptance tests, also random inputs
+
+hours:
+  manual_per_line: 0.08     # hand conversion, per line of procedure SQL
+  manual_base: 2.0
+  review_share: 0.3         # review time as a share of conversion time
+  ai_setup_per_proc: 0.25   # preparing and accepting an AI conversion
+  fix_per_fault: 2.5        # a person finding and fixing a fault a test or the dual run exposed
+  triage_per_divergence: 0.5
+  harness_setup: 24         # building the harness once...
+  harness_setup_estate_procs: 100   # ...for an estate of a hundred procedures; each sample carries its share
+  incident_per_fault: 8     # a fault found in production: incident, fix, data repair
+
+cost:
+  eur_per_hour: 95
+  tokens_per_line: 120
+  tokens_per_fix: 6000
+  eur_per_million_tokens: 6.0

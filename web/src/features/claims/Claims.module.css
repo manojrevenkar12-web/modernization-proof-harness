@@ -1,0 +1,10 @@
+.wrap { display: grid; gap: var(--s-3); }
+.lead { color: var(--ink-2); }
+.list { list-style: none; margin: 0; padding: 0; background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius); }
+.list li { display: grid; grid-template-columns: 70px 1fr auto; gap: var(--s-4); align-items: center; padding: var(--s-3) var(--s-4); border-bottom: 1px solid var(--rule); font-size: var(--t-small); }
+.list li:last-child { border-bottom: 0; }
+.badge { font-weight: 800; font-size: 0.75rem; text-align: center; padding: 2px 0; border-radius: 4px; }
+.pass .badge { background: #d3eeeb; color: #00534f; }
+.fail .badge { background: #f6d9dd; color: #8a1f2f; }
+.val { font-weight: 600; text-align: right; white-space: nowrap; }
+.val small { font-weight: 400; color: var(--ink-3); }

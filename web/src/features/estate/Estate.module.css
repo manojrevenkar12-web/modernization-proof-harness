@@ -1,0 +1,9 @@
+.wrap { display: grid; gap: var(--s-3); align-content: start; }
+.wrap h2 { font-size: var(--t-lead); }
+.lead { color: var(--ink-2); font-size: var(--t-small); }
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
+.list li { padding: var(--s-2) 0 var(--s-3); border-bottom: 1px solid var(--rule); display: grid; gap: var(--s-1); }
+.top { display: flex; justify-content: space-between; gap: var(--s-2); font-size: var(--t-small); }
+.top span { color: var(--ink-3); white-space: nowrap; }
+.tags { display: flex; flex-wrap: wrap; gap: 4px; }
+.tags span { font-size: 0.75rem; padding: 1px 7px; border-radius: 10px; background: #e4e9ef; color: var(--ink-2); }

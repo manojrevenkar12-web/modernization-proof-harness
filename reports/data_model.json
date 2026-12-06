@@ -1,0 +1,44 @@
+{
+ "seed": 1,
+ "days": 30,
+ "payments": 892,
+ "postings": 759,
+ "payments_per_day_simulated": 30.333333333333332,
+ "payments_per_day_production": 40000,
+ "models": {
+  "embed": {
+   "docs_per_posting": 3.782608695652174,
+   "statement_docs_read": 16.816666666666666,
+   "largest_doc_bytes": 1191,
+   "mean_doc_bytes": 609.3318385650224,
+   "days_to_16mb": null,
+   "indexes": [
+    "payments: entries.account_id + entries.posted_on (multikey)"
+   ],
+   "transaction": "payment insert + account balance updates"
+  },
+  "reference": {
+   "docs_per_posting": 9.337285902503293,
+   "statement_docs_read": 23.533333333333335,
+   "largest_doc_bytes": 200,
+   "mean_doc_bytes": 170.08632286995515,
+   "days_to_16mb": null,
+   "indexes": [
+    "ledger_entries: account_id + posted_on",
+    "status_history: payment"
+   ],
+   "transaction": "payment, entries and history inserts + account balance updates"
+  },
+  "over_embed": {
+   "docs_per_posting": 3.782608695652174,
+   "statement_docs_read": 1.0,
+   "largest_doc_bytes": 15413,
+   "mean_doc_bytes": null,
+   "largest_doc": "FEES-GBP",
+   "bytes_per_day_production": 671692.3076923077,
+   "days_to_16mb": 24.977531836921667,
+   "indexes": [],
+   "transaction": "payment insert + entry pushes into account documents"
+  }
+ }
+}

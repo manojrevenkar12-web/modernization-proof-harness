@@ -1,0 +1,6828 @@
+{
+ "estate": {
+  "accounts": [
+   {
+    "account_id": "ACC001",
+    "holder_name": "Piotr Wojcik",
+    "ccy": "GBP",
+    "balance_minor": 1899480,
+    "status": "ACTIVE",
+    "opened_on": "2023-01-19",
+    "last_activity": "2025-10-10"
+   },
+   {
+    "account_id": "ACC002",
+    "holder_name": "Noah Novak",
+    "ccy": "PLN",
+    "balance_minor": 992212,
+    "status": "ACTIVE",
+    "opened_on": "2023-09-06",
+    "last_activity": null
+   },
+   {
+    "account_id": "ACC003",
+    "holder_name": "Marta Kelly",
+    "ccy": "GBP",
+    "balance_minor": 1858758,
+    "status": "ACTIVE",
+    "opened_on": "2023-06-05",
+    "last_activity": "2025-07-08"
+   },
+   {
+    "account_id": "ACC004",
+    "holder_name": "Liam Weber",
+    "ccy": "USD",
+    "balance_minor": 2965471,
+    "status": "ACTIVE",
+    "opened_on": "2020-07-31",
+    "last_activity": "2025-10-29"
+   },
+   {
+    "account_id": "ACC005",
+    "holder_name": "Tomas Novak",
+    "ccy": "PLN",
+    "balance_minor": 838889,
+    "status": "ACTIVE",
+    "opened_on": "2022-12-04",
+    "last_activity": "2025-12-18"
+   },
+   {
+    "account_id": "ACC006",
+    "holder_name": "Aoife Ryan",
+    "ccy": "GBP",
+    "balance_minor": 4462068,
+    "status": "ACTIVE",
+    "opened_on": "2022-05-17",
+    "last_activity": "2025-12-27"
+   },
+   {
+    "account_id": "ACC007",
+    "holder_name": "marta Garcia",
+    "ccy": "USD",
+    "balance_minor": 4220112,
+    "status": "ACTIVE",
+    "opened_on": "2023-10-10",
+    "last_activity": "2025-09-12"
+   },
+   {
+    "account_id": "ACC008",
+    "holder_name": "Sarah Ryan",
+    "ccy": "USD",
+    "balance_minor": 1744821,
+    "status": "ACTIVE",
+    "opened_on": "2021-06-21",
+    "last_activity": "2025-11-07"
+   },
+   {
+    "account_id": "ACC009",
+    "holder_name": "Marta Rossi",
+    "ccy": "USD",
+    "balance_minor": 1818988,
+    "status": "ACTIVE",
+    "opened_on": "2020-12-12",
+    "last_activity": "2025-09-09"
+   },
+   {
+    "account_id": "ACC010",
+    "holder_name": "Aoife Wojcik",
+    "ccy": "USD",
+    "balance_minor": 1050902,
+    "status": "ACTIVE",
+    "opened_on": "2024-11-08",
+    "last_activity": "2025-10-15"
+   },
+   {
+    "account_id": "ACC011",
+    "holder_name": "Noah Walsh",
+    "ccy": "EUR",
+    "balance_minor": 549383,
+    "status": "ACTIVE",
+    "opened_on": "2022-06-20",
+    "last_activity": "2025-07-06"
+   },
+   {
+    "account_id": "ACC012",
+    "holder_name": "Lena Novak",
+    "ccy": "EUR",
+    "balance_minor": 664267,
+    "status": "ACTIVE",
+    "opened_on": "2024-11-17",
+    "last_activity": null
+   },
+   {
+    "account_id": "ACC013",
+    "holder_name": "Emma Novak",
+    "ccy": "USD",
+    "balance_minor": 540869,
+    "status": "ACTIVE",
+    "opened_on": "2020-11-02",
+    "last_activity": "2025-07-20"
+   },
+   {
+    "account_id": "ACC014",
+    "holder_name": "Maria Weber",
+    "ccy": "EUR",
+    "balance_minor": 1048143,
+    "status": "ACTIVE",
+    "opened_on": "2022-07-07",
+    "last_activity": "2025-11-24"
+   },
+   {
+    "account_id": "ACC015",
+    "holder_name": "Sarah Byrne",
+    "ccy": "USD",
+    "balance_minor": 3104614,
+    "status": "ACTIVE",
+    "opened_on": "2022-09-14",
+    "last_activity": null
+   },
+   {
+    "account_id": "ACC016",
+    "holder_name": "Noah Walsh",
+    "ccy": "USD",
+    "balance_minor": 1453529,
+    "status": "ACTIVE",
+    "opened_on": "2025-08-31",
+    "last_activity": null
+   },
+   {
+    "account_id": "ACC017",
+    "holder_name": "Lena Rossi",
+    "ccy": "EUR",
+    "balance_minor": 4720177,
+    "status": "ACTIVE",
+    "opened_on": "2024-06-24",
+    "last_activity": "2025-11-17"
+   },
+   {
+    "account_id": "ACC018",
+    "holder_name": "Emma Byrne",
+    "ccy": "PLN",
+    "balance_minor": 966982,
+    "status": "ACTIVE",
+    "opened_on": "2021-12-01",
+    "last_activity": "2025-09-24"
+   },
+   {
+    "account_id": "ACC019",
+    "holder_name": "Sarah Lopez",
+    "ccy": "GBP",
+    "balance_minor": 3186628,
+    "status": "ACTIVE",
+    "opened_on": "2021-07-16",
+    "last_activity": "2025-11-20"
+   },
+   {
+    "account_id": "ACC020",
+    "holder_name": "Anna Brennan",
+    "ccy": "USD",
+    "balance_minor": 4951295,
+    "status": "ACTIVE",
+    "opened_on": "2022-08-02",
+    "last_activity": null
+   },
+   {
+    "account_id": "ACC021",
+    "holder_name": "Conor Walsh",
+    "ccy": "USD",
+    "balance_minor": 4645814,
+    "status": "ACTIVE",
+    "opened_on": "2023-07-02",
+    "last_activity": "2025-12-12"
+   },
+   {
+    "account_id": "ACC022",
+    "holder_name": "Emma Murphy",
+    "ccy": "PLN",
+    "balance_minor": 3473650,
+    "status": "ACTIVE",
+    "opened_on": "2021-02-02",
+    "last_activity": null
+   },
+   {
+    "account_id": "ACC023",
+    "holder_name": "Jan Lopez",
+    "ccy": "PLN",
+    "balance_minor": 2165370,
+    "status": "ACTIVE",
+    "opened_on": "2024-04-08",
+    "last_activity": "2025-11-12"
+   },
+   {
+    "account_id": "ACC024",
+    "holder_name": "Hugo Walsh",
+    "ccy": "GBP",
+    "balance_minor": 2831345,
+    "status": "ACTIVE",
+    "opened_on": "2025-04-19",
+    "last_activity": "2025-08-01"
+   },
+   {
+    "account_id": "ACC025",
+    "holder_name": "Chloe Schmidt",
+    "ccy": "GBP",
+    "balance_minor": 4684157,
+    "status": "ACTIVE",
+    "opened_on": "2024-05-20",
+    "last_activity": "2025-08-28"
+   },
+   {
+    "account_id": "ACC026",
+    "holder_name": "Aoife Costa",
+    "ccy": "GBP",
+    "balance_minor": 1324561,
+    "status": "ACTIVE",
+    "opened_on": "2022-03-23",
+    "last_activity": "2025-08-11"
+   },
+   {
+    "account_id": "ACC027",
+    "holder_name": "Anna Walsh",
+    "ccy": "EUR",
+    "balance_minor": 1626283,
+    "status": "ACTIVE",
+    "opened_on": "2022-10-25",
+    "last_activity": "2025-08-08"
+   },
+   {
+    "account_id": "ACC028",
+    "holder_name": "Noah Rossi",
+    "ccy": "GBP",
+    "balance_minor": 253456,
+    "status": "ACTIVE",
+    "opened_on": "2023-03-23",
+    "last_activity": "2025-07-24"
+   },
+   {
+    "account_id": "ACC029",
+    "holder_name": "jan Kelly",
+    "ccy": "EUR",
+    "balance_minor": 1519859,
+    "status": "ACTIVE",
+    "opened_on": "2020-09-23",
+    "last_activity": null
+   },
+   {
+    "account_id": "ACC030",
+    "holder_name": "Jan Brennan",
+    "ccy": "USD",
+    "balance_minor": 4829052,
+    "status": "ACTIVE",
+    "opened_on": "2023-07-25",
+    "last_activity": "2025-12-12"
+   },
+   {
+    "account_id": "ACC031",
+    "holder_name": "Anna Brennan",
+    "ccy": "PLN",
+    "balance_minor": 4698499,
+    "status": "ACTIVE",
+    "opened_on": "2025-01-10",
+    "last_activity": "2025-08-06"
+   },
+   {
+    "account_id": "ACC032",
+    "holder_name": "Lena Fischer",
+    "ccy": "USD",
+    "balance_minor": 4786529,
+    "status": "ACTIVE",
+    "opened_on": "2022-03-14",
+    "last_activity": "2025-11-16"
+   },
+   {
+    "account_id": "ACC033",
+    "holder_name": "Lena Moreau",
+    "ccy": "GBP",
+    "balance_minor": 2529100,
+    "status": "ACTIVE",
+    "opened_on": "2020-12-20",
+    "last_activity": "2025-09-26"
+   },
+   {
+    "account_id": "ACC034",
+    "holder_name": "emma Weber",
+    "ccy": "PLN",
+    "balance_minor": 1836647,
+    "status": "ACTIVE",
+    "opened_on": "2021-08-09",
+    "last_activity": "2025-09-30"
+   },
+   {
+    "account_id": "ACC035",
+    "holder_name": "Sofia Nowak",
+    "ccy": "PLN",
+    "balance_minor": 1758757,
+    "status": "ACTIVE",
+    "opened_on": "2023-09-20",
+    "last_activity": "2025-09-09"
+   },
+   {
+    "account_id": "ACC036",
+    "holder_name": "Aoife Ryan",
+    "ccy": "PLN",
+    "balance_minor": 1665829,
+    "status": "ACTIVE",
+    "opened_on": "2023-03-30",
+    "last_activity": "2025-08-14"
+   },
+   {
+    "account_id": "ACC037",
+    "holder_name": "Sarah Wojcik",
+    "ccy": "GBP",
+    "balance_minor": 1177885,
+    "status": "ACTIVE",
+    "opened_on": "2023-12-06",
+    "last_activity": "2025-06-20"
+   },
+   {
+    "account_id": "ACC038",
+    "holder_name": "Piotr Nowak",
+    "ccy": "PLN",
+    "balance_minor": 2789931,
+    "status": "ACTIVE",
+    "opened_on": "2024-08-20",
+    "last_activity": "2025-08-11"
+   },
+   {
+    "account_id": "ACC039",
+    "holder_name": "Jan Dubois",
+    "ccy": "GBP",
+    "balance_minor": 1438772,
+    "status": "ACTIVE",
+    "opened_on": "2024-12-12",
+    "last_activity": "2025-08-21"
+   },
+   {
+    "account_id": "ACC040",
+    "holder_name": "Sarah Kowalski",
+    "ccy": "EUR",
+    "balance_minor": 4073834,
+    "status": "ACTIVE",
+    "opened_on": "2023-11-08",
+    "last_activity": "2025-12-11"
+   },
+   {
+    "account_id": "ACC041",
+    "holder_name": "Lena Walsh",
+    "ccy": "EUR",
+    "balance_minor": 3934770,
+    "status": "ACTIVE",
+    "opened_on": "2025-08-19",
+    "last_activity": "2025-09-29"
+   },
+   {
+    "account_id": "ACC042",
+    "holder_name": "Noah Kelly",
+    "ccy": "GBP",
+    "balance_minor": 2737181,
+    "status": "ACTIVE",
+    "opened_on": "2022-08-01",
+    "last_activity": "2025-11-07"
+   },
+   {
+    "account_id": "ACC043",
+    "holder_name": "Chloe Novak",
+    "ccy": "USD",
+    "balance_minor": 2486394,
+    "status": "ACTIVE",
+    "opened_on": "2023-09-09",
+    "last_activity": "2025-07-19"
+   },
+   {
+    "account_id": "ACC044",
+    "holder_name": "Chloe Brennan",
+    "ccy": "EUR",
+    "balance_minor": 1201622,
+    "status": "ACTIVE",
+    "opened_on": "2025-04-12",
+    "last_activity": "2025-09-04"
+   },
+   {
+    "account_id": "ACC045",
+    "holder_name": "Maria Kowalski",
+    "ccy": "EUR",
+    "balance_minor": 1327930,
+    "status": "ACTIVE",
+    "opened_on": "2024-10-17",
+    "last_activity": "2025-12-11"
+   },
+   {
+    "account_id": "ACC046",
+    "holder_name": "Noah Murphy",
+    "ccy": "EUR",
+    "balance_minor": 2106334,
+    "status": "ACTIVE",
+    "opened_on": "2024-04-12",
+    "last_activity": "2025-08-29"
+   },
+   {
+    "account_id": "ACC047",
+    "holder_name": "Felix Moreau",
+    "ccy": "PLN",
+    "balance_minor": 845617,
+    "status": "ACTIVE",
+    "opened_on": "2021-08-19",
+    "last_activity": "2025-09-03"
+   },
+   {
+    "account_id": "ACC048",
+    "holder_name": "Felix Novak",
+    "ccy": "GBP",
+    "balance_minor": 4571614,
+    "status": "ACTIVE",
+    "opened_on": "2022-09-23",
+    "last_activity": "2025-06-29"
+   },
+   {
+    "account_id": "FEES-EUR",
+    "holder_name": "FEE INCOME EUR",
+    "ccy": "EUR",
+    "balance_minor": 0,
+    "status": "ACTIVE",
+    "opened_on": "2017-10-19",
+    "last_activity": null
+   },
+   {
+    "account_id": "FEES-USD",
+    "holder_name": "FEE INCOME USD",
+    "ccy": "USD",
+    "balance_minor": 0,
+    "status": "ACTIVE",
+    "opened_on": "2017-10-19",
+    "last_activity": null
+   },
+   {
+    "account_id": "FEES-GBP",
+    "holder_name": "FEE INCOME GBP",
+    "ccy": "GBP",
+    "balance_minor": 0,
+    "status": "ACTIVE",
+    "opened_on": "2017-10-19",
+    "last_activity": null
+   },
+   {
+    "account_id": "FEES-PLN",
+    "holder_name": "FEE INCOME PLN",
+    "ccy": "PLN",
+    "balance_minor": 0,
+    "status": "ACTIVE",
+    "opened_on": "2017-10-19",
+    "last_activity": null
+   }
+  ],
+  "fx_rates": [
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "USD",
+    "valid_from": "2025-12-22",
+    "rate": 1.08129055
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "EUR",
+    "valid_from": "2025-12-22",
+    "rate": 0.9248208
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "USD",
+    "valid_from": "2025-12-29",
+    "rate": 1.08380907
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "EUR",
+    "valid_from": "2025-12-29",
+    "rate": 0.92267174
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "USD",
+    "valid_from": "2026-01-05",
+    "rate": 1.08651797
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "EUR",
+    "valid_from": "2026-01-05",
+    "rate": 0.92037134
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "USD",
+    "valid_from": "2026-01-12",
+    "rate": 1.08638918
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "EUR",
+    "valid_from": "2026-01-12",
+    "rate": 0.92048045
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "USD",
+    "valid_from": "2026-01-19",
+    "rate": 1.09484591
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "EUR",
+    "valid_from": "2026-01-19",
+    "rate": 0.91337054
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "USD",
+    "valid_from": "2026-01-26",
+    "rate": 1.09159521
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "EUR",
+    "valid_from": "2026-01-26",
+    "rate": 0.9160905
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "USD",
+    "valid_from": "2026-02-02",
+    "rate": 1.08793918
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "EUR",
+    "valid_from": "2026-02-02",
+    "rate": 0.91916903
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "USD",
+    "valid_from": "2026-02-09",
+    "rate": 1.09656808
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "EUR",
+    "valid_from": "2026-02-09",
+    "rate": 0.91193608
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "USD",
+    "valid_from": "2026-02-16",
+    "rate": 1.09666693
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "EUR",
+    "valid_from": "2026-02-16",
+    "rate": 0.91185388
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "USD",
+    "valid_from": "2026-02-23",
+    "rate": 1.09995612
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "EUR",
+    "valid_from": "2026-02-23",
+    "rate": 0.90912718
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "USD",
+    "valid_from": "2026-03-02",
+    "rate": 1.09891383
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "EUR",
+    "valid_from": "2026-03-02",
+    "rate": 0.90998946
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "GBP",
+    "valid_from": "2025-12-22",
+    "rate": 0.86066301
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "EUR",
+    "valid_from": "2025-12-22",
+    "rate": 1.16189494
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "GBP",
+    "valid_from": "2025-12-29",
+    "rate": 0.86224676
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "EUR",
+    "valid_from": "2025-12-29",
+    "rate": 1.15976081
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "GBP",
+    "valid_from": "2026-01-05",
+    "rate": 0.86203765
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "EUR",
+    "valid_from": "2026-01-05",
+    "rate": 1.16004214
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "GBP",
+    "valid_from": "2026-01-12",
+    "rate": 0.86177456
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "EUR",
+    "valid_from": "2026-01-12",
+    "rate": 1.16039628
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "GBP",
+    "valid_from": "2026-01-19",
+    "rate": 0.86394348
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "EUR",
+    "valid_from": "2026-01-19",
+    "rate": 1.15748313
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "GBP",
+    "valid_from": "2026-01-26",
+    "rate": 0.86296072
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "EUR",
+    "valid_from": "2026-01-26",
+    "rate": 1.15880129
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "GBP",
+    "valid_from": "2026-02-02",
+    "rate": 0.86894291
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "EUR",
+    "valid_from": "2026-02-02",
+    "rate": 1.15082359
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "GBP",
+    "valid_from": "2026-02-09",
+    "rate": 0.86904764
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "EUR",
+    "valid_from": "2026-02-09",
+    "rate": 1.1506849
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "GBP",
+    "valid_from": "2026-02-16",
+    "rate": 0.87505072
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "EUR",
+    "valid_from": "2026-02-16",
+    "rate": 1.1427909
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "GBP",
+    "valid_from": "2026-02-23",
+    "rate": 0.87363475
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "EUR",
+    "valid_from": "2026-02-23",
+    "rate": 1.14464311
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "GBP",
+    "valid_from": "2026-03-02",
+    "rate": 0.86559714
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "EUR",
+    "valid_from": "2026-03-02",
+    "rate": 1.15527184
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "PLN",
+    "valid_from": "2025-12-22",
+    "rate": 4.3125202
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "EUR",
+    "valid_from": "2025-12-22",
+    "rate": 0.23188297
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "PLN",
+    "valid_from": "2025-12-29",
+    "rate": 4.32587483
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "EUR",
+    "valid_from": "2025-12-29",
+    "rate": 0.23116711
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "PLN",
+    "valid_from": "2026-01-05",
+    "rate": 4.29792872
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "EUR",
+    "valid_from": "2026-01-05",
+    "rate": 0.23267022
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "PLN",
+    "valid_from": "2026-01-12",
+    "rate": 4.29822677
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "EUR",
+    "valid_from": "2026-01-12",
+    "rate": 0.23265408
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "PLN",
+    "valid_from": "2026-01-19",
+    "rate": 4.26788321
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "EUR",
+    "valid_from": "2026-01-19",
+    "rate": 0.23430819
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "PLN",
+    "valid_from": "2026-01-26",
+    "rate": 4.2634395
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "EUR",
+    "valid_from": "2026-01-26",
+    "rate": 0.23455241
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "PLN",
+    "valid_from": "2026-02-02",
+    "rate": 4.27434735
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "EUR",
+    "valid_from": "2026-02-02",
+    "rate": 0.23395385
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "PLN",
+    "valid_from": "2026-02-09",
+    "rate": 4.26776985
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "EUR",
+    "valid_from": "2026-02-09",
+    "rate": 0.23431442
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "PLN",
+    "valid_from": "2026-02-16",
+    "rate": 4.26188114
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "EUR",
+    "valid_from": "2026-02-16",
+    "rate": 0.23463817
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "PLN",
+    "valid_from": "2026-02-23",
+    "rate": 4.28208623
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "EUR",
+    "valid_from": "2026-02-23",
+    "rate": 0.23353103
+   },
+   {
+    "ccy_from": "EUR",
+    "ccy_to": "PLN",
+    "valid_from": "2026-03-02",
+    "rate": 4.2649277
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "EUR",
+    "valid_from": "2026-03-02",
+    "rate": 0.23447056
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "GBP",
+    "valid_from": "2025-12-22",
+    "rate": 0.79122873
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "USD",
+    "valid_from": "2025-12-22",
+    "rate": 1.26385704
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "GBP",
+    "valid_from": "2025-12-29",
+    "rate": 0.78866616
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "USD",
+    "valid_from": "2025-12-29",
+    "rate": 1.26796362
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "GBP",
+    "valid_from": "2026-01-05",
+    "rate": 0.78591076
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "USD",
+    "valid_from": "2026-01-05",
+    "rate": 1.27240909
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "GBP",
+    "valid_from": "2026-01-12",
+    "rate": 0.78343938
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "USD",
+    "valid_from": "2026-01-12",
+    "rate": 1.27642294
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "GBP",
+    "valid_from": "2026-01-19",
+    "rate": 0.78155524
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "USD",
+    "valid_from": "2026-01-19",
+    "rate": 1.27950009
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "GBP",
+    "valid_from": "2026-01-26",
+    "rate": 0.78007332
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "USD",
+    "valid_from": "2026-01-26",
+    "rate": 1.28193078
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "GBP",
+    "valid_from": "2026-02-02",
+    "rate": 0.77912652
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "USD",
+    "valid_from": "2026-02-02",
+    "rate": 1.28348859
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "GBP",
+    "valid_from": "2026-02-09",
+    "rate": 0.78414353
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "USD",
+    "valid_from": "2026-02-09",
+    "rate": 1.27527673
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "GBP",
+    "valid_from": "2026-02-16",
+    "rate": 0.7905075
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "USD",
+    "valid_from": "2026-02-16",
+    "rate": 1.26501014
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "GBP",
+    "valid_from": "2026-02-23",
+    "rate": 0.78657672
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "USD",
+    "valid_from": "2026-02-23",
+    "rate": 1.2713318
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "GBP",
+    "valid_from": "2026-03-02",
+    "rate": 0.78404208
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "USD",
+    "valid_from": "2026-03-02",
+    "rate": 1.27544175
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "PLN",
+    "valid_from": "2025-12-22",
+    "rate": 3.97486935
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "USD",
+    "valid_from": "2025-12-22",
+    "rate": 0.2515806
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "PLN",
+    "valid_from": "2025-12-29",
+    "rate": 3.99072929
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "USD",
+    "valid_from": "2025-12-29",
+    "rate": 0.25058077
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "PLN",
+    "valid_from": "2026-01-05",
+    "rate": 4.00770282
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "USD",
+    "valid_from": "2026-01-05",
+    "rate": 0.2495195
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "PLN",
+    "valid_from": "2026-01-12",
+    "rate": 4.01989949
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "USD",
+    "valid_from": "2026-01-12",
+    "rate": 0.24876244
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "PLN",
+    "valid_from": "2026-01-19",
+    "rate": 4.0145121
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "USD",
+    "valid_from": "2026-01-19",
+    "rate": 0.24909627
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "PLN",
+    "valid_from": "2026-01-26",
+    "rate": 4.02459816
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "USD",
+    "valid_from": "2026-01-26",
+    "rate": 0.24847201
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "PLN",
+    "valid_from": "2026-02-02",
+    "rate": 4.03233554
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "USD",
+    "valid_from": "2026-02-02",
+    "rate": 0.24799524
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "PLN",
+    "valid_from": "2026-02-09",
+    "rate": 4.0582611
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "USD",
+    "valid_from": "2026-02-09",
+    "rate": 0.24641096
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "PLN",
+    "valid_from": "2026-02-16",
+    "rate": 4.05297723
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "USD",
+    "valid_from": "2026-02-16",
+    "rate": 0.2467322
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "PLN",
+    "valid_from": "2026-02-23",
+    "rate": 4.04280768
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "USD",
+    "valid_from": "2026-02-23",
+    "rate": 0.24735285
+   },
+   {
+    "ccy_from": "USD",
+    "ccy_to": "PLN",
+    "valid_from": "2026-03-02",
+    "rate": 4.05026774
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "USD",
+    "valid_from": "2026-03-02",
+    "rate": 0.24689726
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "PLN",
+    "valid_from": "2025-12-22",
+    "rate": 5.04472943
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "GBP",
+    "valid_from": "2025-12-22",
+    "rate": 0.19822669
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "PLN",
+    "valid_from": "2025-12-29",
+    "rate": 5.03188454
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "GBP",
+    "valid_from": "2025-12-29",
+    "rate": 0.1987327
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "PLN",
+    "valid_from": "2026-01-05",
+    "rate": 5.05736954
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "GBP",
+    "valid_from": "2026-01-05",
+    "rate": 0.19773125
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "PLN",
+    "valid_from": "2026-01-12",
+    "rate": 5.09945217
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "GBP",
+    "valid_from": "2026-01-12",
+    "rate": 0.1960995
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "PLN",
+    "valid_from": "2026-01-19",
+    "rate": 5.07955931
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "GBP",
+    "valid_from": "2026-01-19",
+    "rate": 0.19686747
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "PLN",
+    "valid_from": "2026-01-26",
+    "rate": 5.0898422
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "GBP",
+    "valid_from": "2026-01-26",
+    "rate": 0.19646975
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "PLN",
+    "valid_from": "2026-02-02",
+    "rate": 5.10770177
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "GBP",
+    "valid_from": "2026-02-02",
+    "rate": 0.19578277
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "PLN",
+    "valid_from": "2026-02-09",
+    "rate": 5.11371943
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "GBP",
+    "valid_from": "2026-02-09",
+    "rate": 0.19555238
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "PLN",
+    "valid_from": "2026-02-16",
+    "rate": 5.11594051
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "GBP",
+    "valid_from": "2026-02-16",
+    "rate": 0.19546748
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "PLN",
+    "valid_from": "2026-02-23",
+    "rate": 5.10924466
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "GBP",
+    "valid_from": "2026-02-23",
+    "rate": 0.19572365
+   },
+   {
+    "ccy_from": "GBP",
+    "ccy_to": "PLN",
+    "valid_from": "2026-03-02",
+    "rate": 5.09640359
+   },
+   {
+    "ccy_from": "PLN",
+    "ccy_to": "GBP",
+    "valid_from": "2026-03-02",
+    "rate": 0.1962168
+   }
+  ],
+  "fee_tiers": [
+   {
+    "ccy": "EUR",
+    "channel": "SEPA",
+    "min_amount": 0,
+    "max_amount": 100000,
+    "fee_bps": 0,
+    "fee_min": 0,
+    "fee_max": 0
+   },
+   {
+    "ccy": "EUR",
+    "channel": "SEPA",
+    "min_amount": 100000,
+    "max_amount": 1000000,
+    "fee_bps": 5,
+    "fee_min": 20,
+    "fee_max": 500
+   },
+   {
+    "ccy": "EUR",
+    "channel": "SEPA",
+    "min_amount": 1000000,
+    "max_amount": null,
+    "fee_bps": 3,
+    "fee_min": 300,
+    "fee_max": 2500
+   },
+   {
+    "ccy": "EUR",
+    "channel": "SWIFT",
+    "min_amount": 0,
+    "max_amount": 500000,
+    "fee_bps": 25,
+    "fee_min": 150,
+    "fee_max": 1500
+   },
+   {
+    "ccy": "EUR",
+    "channel": "SWIFT",
+    "min_amount": 500000,
+    "max_amount": null,
+    "fee_bps": 15,
+    "fee_min": 1200,
+    "fee_max": 6000
+   },
+   {
+    "ccy": "EUR",
+    "channel": "INSTANT",
+    "min_amount": 0,
+    "max_amount": 1500000,
+    "fee_bps": 10,
+    "fee_min": 10,
+    "fee_max": 900
+   },
+   {
+    "ccy": "USD",
+    "channel": "SEPA",
+    "min_amount": 0,
+    "max_amount": 100000,
+    "fee_bps": 0,
+    "fee_min": 0,
+    "fee_max": 0
+   },
+   {
+    "ccy": "USD",
+    "channel": "SEPA",
+    "min_amount": 100000,
+    "max_amount": 1000000,
+    "fee_bps": 5,
+    "fee_min": 20,
+    "fee_max": 500
+   },
+   {
+    "ccy": "USD",
+    "channel": "SEPA",
+    "min_amount": 1000000,
+    "max_amount": null,
+    "fee_bps": 3,
+    "fee_min": 300,
+    "fee_max": 2500
+   },
+   {
+    "ccy": "USD",
+    "channel": "SWIFT",
+    "min_amount": 0,
+    "max_amount": 500000,
+    "fee_bps": 25,
+    "fee_min": 150,
+    "fee_max": 1500
+   },
+   {
+    "ccy": "USD",
+    "channel": "SWIFT",
+    "min_amount": 500000,
+    "max_amount": null,
+    "fee_bps": 15,
+    "fee_min": 1200,
+    "fee_max": 6000
+   },
+   {
+    "ccy": "USD",
+    "channel": "INSTANT",
+    "min_amount": 0,
+    "max_amount": 1500000,
+    "fee_bps": 10,
+    "fee_min": 10,
+    "fee_max": 900
+   },
+   {
+    "ccy": "GBP",
+    "channel": "SEPA",
+    "min_amount": 0,
+    "max_amount": 100000,
+    "fee_bps": 0,
+    "fee_min": 0,
+    "fee_max": 0
+   },
+   {
+    "ccy": "GBP",
+    "channel": "SEPA",
+    "min_amount": 100000,
+    "max_amount": 1000000,
+    "fee_bps": 5,
+    "fee_min": 20,
+    "fee_max": 500
+   },
+   {
+    "ccy": "GBP",
+    "channel": "SEPA",
+    "min_amount": 1000000,
+    "max_amount": null,
+    "fee_bps": 3,
+    "fee_min": 300,
+    "fee_max": 2500
+   },
+   {
+    "ccy": "GBP",
+    "channel": "SWIFT",
+    "min_amount": 0,
+    "max_amount": 500000,
+    "fee_bps": 25,
+    "fee_min": 150,
+    "fee_max": 1500
+   },
+   {
+    "ccy": "GBP",
+    "channel": "SWIFT",
+    "min_amount": 500000,
+    "max_amount": null,
+    "fee_bps": 15,
+    "fee_min": 1200,
+    "fee_max": 6000
+   },
+   {
+    "ccy": "GBP",
+    "channel": "INSTANT",
+    "min_amount": 0,
+    "max_amount": 1500000,
+    "fee_bps": 10,
+    "fee_min": 10,
+    "fee_max": 900
+   },
+   {
+    "ccy": "PLN",
+    "channel": "SEPA",
+    "min_amount": 0,
+    "max_amount": 100000,
+    "fee_bps": 0,
+    "fee_min": 0,
+    "fee_max": 0
+   },
+   {
+    "ccy": "PLN",
+    "channel": "SEPA",
+    "min_amount": 100000,
+    "max_amount": 1000000,
+    "fee_bps": 5,
+    "fee_min": 20,
+    "fee_max": 500
+   },
+   {
+    "ccy": "PLN",
+    "channel": "SEPA",
+    "min_amount": 1000000,
+    "max_amount": null,
+    "fee_bps": 3,
+    "fee_min": 300,
+    "fee_max": 2500
+   },
+   {
+    "ccy": "PLN",
+    "channel": "SWIFT",
+    "min_amount": 0,
+    "max_amount": 500000,
+    "fee_bps": 25,
+    "fee_min": 150,
+    "fee_max": 1500
+   },
+   {
+    "ccy": "PLN",
+    "channel": "SWIFT",
+    "min_amount": 500000,
+    "max_amount": null,
+    "fee_bps": 15,
+    "fee_min": 1200,
+    "fee_max": 6000
+   },
+   {
+    "ccy": "PLN",
+    "channel": "INSTANT",
+    "min_amount": 0,
+    "max_amount": 1500000,
+    "fee_bps": 10,
+    "fee_min": 10,
+    "fee_max": 900
+   }
+  ],
+  "sanctions": [
+   "MARTA GARCIA",
+   "JAN KELLY",
+   "EMMA WEBER",
+   "VIKTOR ORLOV",
+   "IMRAN QADIR"
+  ]
+ },
+ "vectors": [
+  {
+   "id": "calc_fee:tier_edge:0",
+   "proc": "calc_fee",
+   "args": [
+    1,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:1",
+   "proc": "calc_fee",
+   "args": [
+    100000,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:2",
+   "proc": "calc_fee",
+   "args": [
+    100001,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:3",
+   "proc": "calc_fee",
+   "args": [
+    99999,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:4",
+   "proc": "calc_fee",
+   "args": [
+    100000,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:5",
+   "proc": "calc_fee",
+   "args": [
+    100001,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:6",
+   "proc": "calc_fee",
+   "args": [
+    1000000,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:7",
+   "proc": "calc_fee",
+   "args": [
+    1000001,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:8",
+   "proc": "calc_fee",
+   "args": [
+    999999,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 500,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:9",
+   "proc": "calc_fee",
+   "args": [
+    101000,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 51,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:10",
+   "proc": "calc_fee",
+   "args": [
+    107000,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 54,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:11",
+   "proc": "calc_fee",
+   "args": [
+    113000,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 57,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:12",
+   "proc": "calc_fee",
+   "args": [
+    1000000,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:13",
+   "proc": "calc_fee",
+   "args": [
+    1000001,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:14",
+   "proc": "calc_fee",
+   "args": [
+    1005000,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 302,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:15",
+   "proc": "calc_fee",
+   "args": [
+    1035000,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 311,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:16",
+   "proc": "calc_fee",
+   "args": [
+    1065000,
+    "EUR",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 320,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:17",
+   "proc": "calc_fee",
+   "args": [
+    1,
+    "EUR",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:18",
+   "proc": "calc_fee",
+   "args": [
+    500000,
+    "EUR",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:19",
+   "proc": "calc_fee",
+   "args": [
+    500001,
+    "EUR",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:20",
+   "proc": "calc_fee",
+   "args": [
+    499999,
+    "EUR",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1250,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:21",
+   "proc": "calc_fee",
+   "args": [
+    200,
+    "EUR",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:22",
+   "proc": "calc_fee",
+   "args": [
+    1400,
+    "EUR",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:23",
+   "proc": "calc_fee",
+   "args": [
+    2600,
+    "EUR",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:24",
+   "proc": "calc_fee",
+   "args": [
+    500000,
+    "EUR",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:25",
+   "proc": "calc_fee",
+   "args": [
+    500001,
+    "EUR",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:26",
+   "proc": "calc_fee",
+   "args": [
+    501000,
+    "EUR",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:27",
+   "proc": "calc_fee",
+   "args": [
+    507000,
+    "EUR",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:28",
+   "proc": "calc_fee",
+   "args": [
+    513000,
+    "EUR",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:29",
+   "proc": "calc_fee",
+   "args": [
+    1,
+    "EUR",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:30",
+   "proc": "calc_fee",
+   "args": [
+    1500000,
+    "EUR",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:31",
+   "proc": "calc_fee",
+   "args": [
+    1500001,
+    "EUR",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:32",
+   "proc": "calc_fee",
+   "args": [
+    1499999,
+    "EUR",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 900,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:33",
+   "proc": "calc_fee",
+   "args": [
+    500,
+    "EUR",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:34",
+   "proc": "calc_fee",
+   "args": [
+    3500,
+    "EUR",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:35",
+   "proc": "calc_fee",
+   "args": [
+    6500,
+    "EUR",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:36",
+   "proc": "calc_fee",
+   "args": [
+    1,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:37",
+   "proc": "calc_fee",
+   "args": [
+    100000,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:38",
+   "proc": "calc_fee",
+   "args": [
+    100001,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:39",
+   "proc": "calc_fee",
+   "args": [
+    99999,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:40",
+   "proc": "calc_fee",
+   "args": [
+    100000,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:41",
+   "proc": "calc_fee",
+   "args": [
+    100001,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:42",
+   "proc": "calc_fee",
+   "args": [
+    1000000,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:43",
+   "proc": "calc_fee",
+   "args": [
+    1000001,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:44",
+   "proc": "calc_fee",
+   "args": [
+    999999,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 500,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:45",
+   "proc": "calc_fee",
+   "args": [
+    101000,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 51,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:46",
+   "proc": "calc_fee",
+   "args": [
+    107000,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 54,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:47",
+   "proc": "calc_fee",
+   "args": [
+    113000,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 57,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:48",
+   "proc": "calc_fee",
+   "args": [
+    1000000,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:49",
+   "proc": "calc_fee",
+   "args": [
+    1000001,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:50",
+   "proc": "calc_fee",
+   "args": [
+    1005000,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 302,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:51",
+   "proc": "calc_fee",
+   "args": [
+    1035000,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 311,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:52",
+   "proc": "calc_fee",
+   "args": [
+    1065000,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 320,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:53",
+   "proc": "calc_fee",
+   "args": [
+    1,
+    "USD",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:54",
+   "proc": "calc_fee",
+   "args": [
+    500000,
+    "USD",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:55",
+   "proc": "calc_fee",
+   "args": [
+    500001,
+    "USD",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:56",
+   "proc": "calc_fee",
+   "args": [
+    499999,
+    "USD",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1250,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:57",
+   "proc": "calc_fee",
+   "args": [
+    200,
+    "USD",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:58",
+   "proc": "calc_fee",
+   "args": [
+    1400,
+    "USD",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:59",
+   "proc": "calc_fee",
+   "args": [
+    2600,
+    "USD",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:60",
+   "proc": "calc_fee",
+   "args": [
+    500000,
+    "USD",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:61",
+   "proc": "calc_fee",
+   "args": [
+    500001,
+    "USD",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:62",
+   "proc": "calc_fee",
+   "args": [
+    501000,
+    "USD",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:63",
+   "proc": "calc_fee",
+   "args": [
+    507000,
+    "USD",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:64",
+   "proc": "calc_fee",
+   "args": [
+    513000,
+    "USD",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:65",
+   "proc": "calc_fee",
+   "args": [
+    1,
+    "USD",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:66",
+   "proc": "calc_fee",
+   "args": [
+    1500000,
+    "USD",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:67",
+   "proc": "calc_fee",
+   "args": [
+    1500001,
+    "USD",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:68",
+   "proc": "calc_fee",
+   "args": [
+    1499999,
+    "USD",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 900,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:69",
+   "proc": "calc_fee",
+   "args": [
+    500,
+    "USD",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:70",
+   "proc": "calc_fee",
+   "args": [
+    3500,
+    "USD",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:71",
+   "proc": "calc_fee",
+   "args": [
+    6500,
+    "USD",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:72",
+   "proc": "calc_fee",
+   "args": [
+    1,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:73",
+   "proc": "calc_fee",
+   "args": [
+    100000,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:74",
+   "proc": "calc_fee",
+   "args": [
+    100001,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:75",
+   "proc": "calc_fee",
+   "args": [
+    99999,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:76",
+   "proc": "calc_fee",
+   "args": [
+    100000,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:77",
+   "proc": "calc_fee",
+   "args": [
+    100001,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:78",
+   "proc": "calc_fee",
+   "args": [
+    1000000,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:79",
+   "proc": "calc_fee",
+   "args": [
+    1000001,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:80",
+   "proc": "calc_fee",
+   "args": [
+    999999,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 500,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:81",
+   "proc": "calc_fee",
+   "args": [
+    101000,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 51,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:82",
+   "proc": "calc_fee",
+   "args": [
+    107000,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 54,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:83",
+   "proc": "calc_fee",
+   "args": [
+    113000,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 57,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:84",
+   "proc": "calc_fee",
+   "args": [
+    1000000,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:85",
+   "proc": "calc_fee",
+   "args": [
+    1000001,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:86",
+   "proc": "calc_fee",
+   "args": [
+    1005000,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 302,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:87",
+   "proc": "calc_fee",
+   "args": [
+    1035000,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 311,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:88",
+   "proc": "calc_fee",
+   "args": [
+    1065000,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 320,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:89",
+   "proc": "calc_fee",
+   "args": [
+    1,
+    "GBP",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:90",
+   "proc": "calc_fee",
+   "args": [
+    500000,
+    "GBP",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:91",
+   "proc": "calc_fee",
+   "args": [
+    500001,
+    "GBP",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:92",
+   "proc": "calc_fee",
+   "args": [
+    499999,
+    "GBP",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1250,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:93",
+   "proc": "calc_fee",
+   "args": [
+    200,
+    "GBP",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:94",
+   "proc": "calc_fee",
+   "args": [
+    1400,
+    "GBP",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:95",
+   "proc": "calc_fee",
+   "args": [
+    2600,
+    "GBP",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:96",
+   "proc": "calc_fee",
+   "args": [
+    500000,
+    "GBP",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:97",
+   "proc": "calc_fee",
+   "args": [
+    500001,
+    "GBP",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:98",
+   "proc": "calc_fee",
+   "args": [
+    501000,
+    "GBP",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:99",
+   "proc": "calc_fee",
+   "args": [
+    507000,
+    "GBP",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:100",
+   "proc": "calc_fee",
+   "args": [
+    513000,
+    "GBP",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:101",
+   "proc": "calc_fee",
+   "args": [
+    1,
+    "GBP",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:102",
+   "proc": "calc_fee",
+   "args": [
+    1500000,
+    "GBP",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:103",
+   "proc": "calc_fee",
+   "args": [
+    1500001,
+    "GBP",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:104",
+   "proc": "calc_fee",
+   "args": [
+    1499999,
+    "GBP",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 900,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:105",
+   "proc": "calc_fee",
+   "args": [
+    500,
+    "GBP",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:106",
+   "proc": "calc_fee",
+   "args": [
+    3500,
+    "GBP",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:107",
+   "proc": "calc_fee",
+   "args": [
+    6500,
+    "GBP",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:108",
+   "proc": "calc_fee",
+   "args": [
+    1,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:109",
+   "proc": "calc_fee",
+   "args": [
+    100000,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:110",
+   "proc": "calc_fee",
+   "args": [
+    100001,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:111",
+   "proc": "calc_fee",
+   "args": [
+    99999,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:112",
+   "proc": "calc_fee",
+   "args": [
+    100000,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:113",
+   "proc": "calc_fee",
+   "args": [
+    100001,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 50,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:114",
+   "proc": "calc_fee",
+   "args": [
+    1000000,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:115",
+   "proc": "calc_fee",
+   "args": [
+    1000001,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:116",
+   "proc": "calc_fee",
+   "args": [
+    999999,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 500,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:117",
+   "proc": "calc_fee",
+   "args": [
+    101000,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 51,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:118",
+   "proc": "calc_fee",
+   "args": [
+    107000,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 54,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:119",
+   "proc": "calc_fee",
+   "args": [
+    113000,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 57,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:120",
+   "proc": "calc_fee",
+   "args": [
+    1000000,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:121",
+   "proc": "calc_fee",
+   "args": [
+    1000001,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 300,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:122",
+   "proc": "calc_fee",
+   "args": [
+    1005000,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 302,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:123",
+   "proc": "calc_fee",
+   "args": [
+    1035000,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 311,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:124",
+   "proc": "calc_fee",
+   "args": [
+    1065000,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 320,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:125",
+   "proc": "calc_fee",
+   "args": [
+    1,
+    "PLN",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:126",
+   "proc": "calc_fee",
+   "args": [
+    500000,
+    "PLN",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:127",
+   "proc": "calc_fee",
+   "args": [
+    500001,
+    "PLN",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:128",
+   "proc": "calc_fee",
+   "args": [
+    499999,
+    "PLN",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1250,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:129",
+   "proc": "calc_fee",
+   "args": [
+    200,
+    "PLN",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:130",
+   "proc": "calc_fee",
+   "args": [
+    1400,
+    "PLN",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:131",
+   "proc": "calc_fee",
+   "args": [
+    2600,
+    "PLN",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:132",
+   "proc": "calc_fee",
+   "args": [
+    500000,
+    "PLN",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:133",
+   "proc": "calc_fee",
+   "args": [
+    500001,
+    "PLN",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:134",
+   "proc": "calc_fee",
+   "args": [
+    501000,
+    "PLN",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:135",
+   "proc": "calc_fee",
+   "args": [
+    507000,
+    "PLN",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:136",
+   "proc": "calc_fee",
+   "args": [
+    513000,
+    "PLN",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 1200,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:137",
+   "proc": "calc_fee",
+   "args": [
+    1,
+    "PLN",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:138",
+   "proc": "calc_fee",
+   "args": [
+    1500000,
+    "PLN",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:139",
+   "proc": "calc_fee",
+   "args": [
+    1500001,
+    "PLN",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:tier_edge:140",
+   "proc": "calc_fee",
+   "args": [
+    1499999,
+    "PLN",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 900,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:141",
+   "proc": "calc_fee",
+   "args": [
+    500,
+    "PLN",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:142",
+   "proc": "calc_fee",
+   "args": [
+    3500,
+    "PLN",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:half_unit:143",
+   "proc": "calc_fee",
+   "args": [
+    6500,
+    "PLN",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:random:0",
+   "proc": "calc_fee",
+   "args": [
+    34984,
+    "USD",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 35,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:random:1",
+   "proc": "calc_fee",
+   "args": [
+    99098,
+    "USD",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:random:2",
+   "proc": "calc_fee",
+   "args": [
+    31278,
+    "GBP",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": 150,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:random:3",
+   "proc": "calc_fee",
+   "args": [
+    12117,
+    "GBP",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:random:4",
+   "proc": "calc_fee",
+   "args": [
+    10466,
+    "GBP",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 10,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:random:5",
+   "proc": "calc_fee",
+   "args": [
+    5291,
+    "PLN",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": 0,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:random:6",
+   "proc": "calc_fee",
+   "args": [
+    20262,
+    "EUR",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 20,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "calc_fee:random:7",
+   "proc": "calc_fee",
+   "args": [
+    82927,
+    "EUR",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": 83,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:0",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "EUR",
+    "GBP",
+    "2025-12-28"
+   ],
+   "setup": [],
+   "expected": 86069,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:1",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "EUR",
+    "GBP",
+    "2025-12-29"
+   ],
+   "setup": [],
+   "expected": 86227,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:2",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "EUR",
+    "GBP",
+    "2026-01-04"
+   ],
+   "setup": [],
+   "expected": 86227,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:3",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "EUR",
+    "GBP",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 86206,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:4",
+   "proc": "convert_amount",
+   "args": [
+    10000000,
+    "EUR",
+    "GBP",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 8620377,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:5",
+   "proc": "convert_amount",
+   "args": [
+    30000000,
+    "EUR",
+    "GBP",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 25861130,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:6",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "EUR",
+    "PLN",
+    "2025-12-28"
+   ],
+   "setup": [],
+   "expected": 431265,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:7",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "EUR",
+    "PLN",
+    "2025-12-29"
+   ],
+   "setup": [],
+   "expected": 432600,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:8",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "EUR",
+    "PLN",
+    "2026-01-04"
+   ],
+   "setup": [],
+   "expected": 432600,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:9",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "EUR",
+    "PLN",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 429806,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:10",
+   "proc": "convert_amount",
+   "args": [
+    6250000,
+    "EUR",
+    "PLN",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 26862055,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:11",
+   "proc": "convert_amount",
+   "args": [
+    18750000,
+    "EUR",
+    "PLN",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 80586164,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:12",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "EUR",
+    "USD",
+    "2025-12-28"
+   ],
+   "setup": [],
+   "expected": 108132,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:13",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "EUR",
+    "USD",
+    "2025-12-29"
+   ],
+   "setup": [],
+   "expected": 108384,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:14",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "EUR",
+    "USD",
+    "2026-01-04"
+   ],
+   "setup": [],
+   "expected": 108384,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:15",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "EUR",
+    "USD",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 108655,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:16",
+   "proc": "convert_amount",
+   "args": [
+    50000000,
+    "EUR",
+    "USD",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 54325899,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:17",
+   "proc": "convert_amount",
+   "args": [
+    150000000,
+    "EUR",
+    "USD",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 162977696,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:18",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "GBP",
+    "EUR",
+    "2025-12-28"
+   ],
+   "setup": [],
+   "expected": 116193,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:19",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "GBP",
+    "EUR",
+    "2025-12-29"
+   ],
+   "setup": [],
+   "expected": 115980,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:20",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "GBP",
+    "EUR",
+    "2026-01-04"
+   ],
+   "setup": [],
+   "expected": 115980,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:21",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "GBP",
+    "EUR",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 116008,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:22",
+   "proc": "convert_amount",
+   "args": [
+    25000000,
+    "GBP",
+    "EUR",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 29001054,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:23",
+   "proc": "convert_amount",
+   "args": [
+    75000000,
+    "GBP",
+    "EUR",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 87003161,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:24",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "GBP",
+    "PLN",
+    "2025-12-28"
+   ],
+   "setup": [],
+   "expected": 504488,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:25",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "GBP",
+    "PLN",
+    "2025-12-29"
+   ],
+   "setup": [],
+   "expected": 503204,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:26",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "GBP",
+    "PLN",
+    "2026-01-04"
+   ],
+   "setup": [],
+   "expected": 503204,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:27",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "GBP",
+    "PLN",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 505752,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:28",
+   "proc": "convert_amount",
+   "args": [
+    25000000,
+    "GBP",
+    "PLN",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 126434239,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:29",
+   "proc": "convert_amount",
+   "args": [
+    75000000,
+    "GBP",
+    "PLN",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 379302716,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:30",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "GBP",
+    "USD",
+    "2025-12-28"
+   ],
+   "setup": [],
+   "expected": 126389,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:31",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "GBP",
+    "USD",
+    "2025-12-29"
+   ],
+   "setup": [],
+   "expected": 126800,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:32",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "GBP",
+    "USD",
+    "2026-01-04"
+   ],
+   "setup": [],
+   "expected": 126800,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:33",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "GBP",
+    "USD",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 127245,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:34",
+   "proc": "convert_amount",
+   "args": [
+    50000000,
+    "GBP",
+    "USD",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 63620455,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:35",
+   "proc": "convert_amount",
+   "args": [
+    150000000,
+    "GBP",
+    "USD",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 190861364,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:36",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "PLN",
+    "EUR",
+    "2025-12-28"
+   ],
+   "setup": [],
+   "expected": 23189,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:37",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "PLN",
+    "EUR",
+    "2025-12-29"
+   ],
+   "setup": [],
+   "expected": 23117,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:38",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "PLN",
+    "EUR",
+    "2026-01-04"
+   ],
+   "setup": [],
+   "expected": 23117,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:39",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "PLN",
+    "EUR",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 23268,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:40",
+   "proc": "convert_amount",
+   "args": [
+    25000000,
+    "PLN",
+    "EUR",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 5816756,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:41",
+   "proc": "convert_amount",
+   "args": [
+    75000000,
+    "PLN",
+    "EUR",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 17450267,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:42",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "PLN",
+    "GBP",
+    "2025-12-28"
+   ],
+   "setup": [],
+   "expected": 19823,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:43",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "PLN",
+    "GBP",
+    "2025-12-29"
+   ],
+   "setup": [],
+   "expected": 19874,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:44",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "PLN",
+    "GBP",
+    "2026-01-04"
+   ],
+   "setup": [],
+   "expected": 19874,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:45",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "PLN",
+    "GBP",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 19774,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:46",
+   "proc": "convert_amount",
+   "args": [
+    80000,
+    "PLN",
+    "GBP",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 15819,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:47",
+   "proc": "convert_amount",
+   "args": [
+    240000,
+    "PLN",
+    "GBP",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 47456,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:48",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "PLN",
+    "USD",
+    "2025-12-28"
+   ],
+   "setup": [],
+   "expected": 25159,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:49",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "PLN",
+    "USD",
+    "2025-12-29"
+   ],
+   "setup": [],
+   "expected": 25059,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:50",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "PLN",
+    "USD",
+    "2026-01-04"
+   ],
+   "setup": [],
+   "expected": 25059,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:51",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "PLN",
+    "USD",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 24953,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:52",
+   "proc": "convert_amount",
+   "args": [
+    1000000,
+    "PLN",
+    "USD",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 249520,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:53",
+   "proc": "convert_amount",
+   "args": [
+    3000000,
+    "PLN",
+    "USD",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 748559,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:54",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "USD",
+    "EUR",
+    "2025-12-28"
+   ],
+   "setup": [],
+   "expected": 92485,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:55",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "USD",
+    "EUR",
+    "2025-12-29"
+   ],
+   "setup": [],
+   "expected": 92270,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:56",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "USD",
+    "EUR",
+    "2026-01-04"
+   ],
+   "setup": [],
+   "expected": 92270,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:57",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "USD",
+    "EUR",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 92040,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:58",
+   "proc": "convert_amount",
+   "args": [
+    25000000,
+    "USD",
+    "EUR",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 23009284,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:59",
+   "proc": "convert_amount",
+   "args": [
+    75000000,
+    "USD",
+    "EUR",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 69027851,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:60",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "USD",
+    "GBP",
+    "2025-12-28"
+   ],
+   "setup": [],
+   "expected": 79125,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:61",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "USD",
+    "GBP",
+    "2025-12-29"
+   ],
+   "setup": [],
+   "expected": 78869,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:62",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "USD",
+    "GBP",
+    "2026-01-04"
+   ],
+   "setup": [],
+   "expected": 78869,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:63",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "USD",
+    "GBP",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 78593,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:64",
+   "proc": "convert_amount",
+   "args": [
+    12500000,
+    "USD",
+    "GBP",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 9823885,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:65",
+   "proc": "convert_amount",
+   "args": [
+    37500000,
+    "USD",
+    "GBP",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 29471654,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:66",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "USD",
+    "PLN",
+    "2025-12-28"
+   ],
+   "setup": [],
+   "expected": 397499,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:67",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "USD",
+    "PLN",
+    "2025-12-29"
+   ],
+   "setup": [],
+   "expected": 399085,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:68",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "USD",
+    "PLN",
+    "2026-01-04"
+   ],
+   "setup": [],
+   "expected": 399085,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:effective_date:69",
+   "proc": "convert_amount",
+   "args": [
+    100003,
+    "USD",
+    "PLN",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 400782,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:70",
+   "proc": "convert_amount",
+   "args": [
+    25000000,
+    "USD",
+    "PLN",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 100192571,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:half_unit:71",
+   "proc": "convert_amount",
+   "args": [
+    75000000,
+    "USD",
+    "PLN",
+    "2026-01-05"
+   ],
+   "setup": [],
+   "expected": 300577712,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:random:0",
+   "proc": "convert_amount",
+   "args": [
+    80195,
+    "EUR",
+    "GBP",
+    "2026-01-06"
+   ],
+   "setup": [],
+   "expected": 69131,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:random:1",
+   "proc": "convert_amount",
+   "args": [
+    70932,
+    "GBP",
+    "EUR",
+    "2026-01-28"
+   ],
+   "setup": [],
+   "expected": 82196,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:random:2",
+   "proc": "convert_amount",
+   "args": [
+    21018,
+    "USD",
+    "EUR",
+    "2026-01-20"
+   ],
+   "setup": [],
+   "expected": 19197,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:random:3",
+   "proc": "convert_amount",
+   "args": [
+    430333,
+    "EUR",
+    "PLN",
+    "2026-02-07"
+   ],
+   "setup": [],
+   "expected": 1839393,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:random:4",
+   "proc": "convert_amount",
+   "args": [
+    47485,
+    "USD",
+    "EUR",
+    "2026-01-09"
+   ],
+   "setup": [],
+   "expected": 43704,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:random:5",
+   "proc": "convert_amount",
+   "args": [
+    49158,
+    "GBP",
+    "PLN",
+    "2026-01-30"
+   ],
+   "setup": [],
+   "expected": 250206,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:random:6",
+   "proc": "convert_amount",
+   "args": [
+    18664,
+    "USD",
+    "GBP",
+    "2026-01-19"
+   ],
+   "setup": [],
+   "expected": 14587,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "convert_amount:random:7",
+   "proc": "convert_amount",
+   "args": [
+    55930,
+    "PLN",
+    "USD",
+    "2026-01-09"
+   ],
+   "setup": [],
+   "expected": 13956,
+   "balances": {
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:retry:0",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00001",
+    "ACC027",
+    "ACC009",
+    5000,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [
+    {
+     "proc": "post_payment",
+     "args": [
+      "BPOS00001",
+      "ACC027",
+      "ACC009",
+      5000,
+      "EUR",
+      "2026-01-08",
+      "SEPA"
+     ]
+    }
+   ],
+   "expected": "DUPLICATE",
+   "balances": {
+    "ACC009": 1824421,
+    "ACC027": 1621283,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:name_variant:1",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00002",
+    "ACC027",
+    "ACC007",
+    5000,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [
+    {
+     "edit": "holder_name",
+     "account": "ACC007",
+     "value": "marta Garcia"
+    }
+   ],
+   "expected": "HELD",
+   "balances": {
+    "ACC007": 4220112,
+    "ACC027": 1626283,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:name_variant:2",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00003",
+    "ACC027",
+    "ACC007",
+    5000,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [
+    {
+     "edit": "holder_name",
+     "account": "ACC007",
+     "value": "marta garcia"
+    }
+   ],
+   "expected": "HELD",
+   "balances": {
+    "ACC007": 4220112,
+    "ACC027": 1626283,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:name_variant:3",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00004",
+    "ACC027",
+    "ACC007",
+    5000,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [
+    {
+     "edit": "holder_name",
+     "account": "ACC007",
+     "value": "MARTA  GARCIA"
+    }
+   ],
+   "expected": "HELD",
+   "balances": {
+    "ACC007": 4220112,
+    "ACC027": 1626283,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:name_variant:4",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00005",
+    "ACC027",
+    "ACC007",
+    5000,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [
+    {
+     "edit": "holder_name",
+     "account": "ACC007",
+     "value": " Marta Garcia "
+    }
+   ],
+   "expected": "HELD",
+   "balances": {
+    "ACC007": 4220112,
+    "ACC027": 1626283,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:name_variant:5",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00006",
+    "ACC027",
+    "ACC029",
+    5000,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [
+    {
+     "edit": "holder_name",
+     "account": "ACC029",
+     "value": "jan Kelly"
+    }
+   ],
+   "expected": "HELD",
+   "balances": {
+    "ACC027": 1626283,
+    "ACC029": 1519859,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:name_variant:6",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00007",
+    "ACC027",
+    "ACC029",
+    5000,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [
+    {
+     "edit": "holder_name",
+     "account": "ACC029",
+     "value": "jan kelly"
+    }
+   ],
+   "expected": "HELD",
+   "balances": {
+    "ACC027": 1626283,
+    "ACC029": 1519859,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:name_variant:7",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00008",
+    "ACC027",
+    "ACC029",
+    5000,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [
+    {
+     "edit": "holder_name",
+     "account": "ACC029",
+     "value": "JAN  KELLY"
+    }
+   ],
+   "expected": "HELD",
+   "balances": {
+    "ACC027": 1626283,
+    "ACC029": 1519859,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:name_variant:8",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00009",
+    "ACC027",
+    "ACC029",
+    5000,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [
+    {
+     "edit": "holder_name",
+     "account": "ACC029",
+     "value": " Jan Kelly "
+    }
+   ],
+   "expected": "HELD",
+   "balances": {
+    "ACC027": 1626283,
+    "ACC029": 1519859,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:name_variant:9",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00010",
+    "ACC027",
+    "ACC034",
+    5000,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [
+    {
+     "edit": "holder_name",
+     "account": "ACC034",
+     "value": "emma Weber"
+    }
+   ],
+   "expected": "HELD",
+   "balances": {
+    "ACC027": 1626283,
+    "ACC034": 1836647,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:name_variant:10",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00011",
+    "ACC027",
+    "ACC034",
+    5000,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [
+    {
+     "edit": "holder_name",
+     "account": "ACC034",
+     "value": "emma weber"
+    }
+   ],
+   "expected": "HELD",
+   "balances": {
+    "ACC027": 1626283,
+    "ACC034": 1836647,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:name_variant:11",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00012",
+    "ACC027",
+    "ACC034",
+    5000,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [
+    {
+     "edit": "holder_name",
+     "account": "ACC034",
+     "value": "EMMA  WEBER"
+    }
+   ],
+   "expected": "HELD",
+   "balances": {
+    "ACC027": 1626283,
+    "ACC034": 1836647,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:name_variant:12",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00013",
+    "ACC027",
+    "ACC034",
+    5000,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [
+    {
+     "edit": "holder_name",
+     "account": "ACC034",
+     "value": " Emma Weber "
+    }
+   ],
+   "expected": "HELD",
+   "balances": {
+    "ACC027": 1626283,
+    "ACC034": 1836647,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:funds_edge:13",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00014",
+    "ACC027",
+    "ACC004",
+    1626283,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": "REJECTED",
+   "balances": {
+    "ACC004": 2965471,
+    "ACC027": 1626283,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:funds_edge:14",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00015",
+    "ACC027",
+    "ACC035",
+    1626282,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": "REJECTED",
+   "balances": {
+    "ACC027": 1626283,
+    "ACC035": 1758757,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:funds_edge:15",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00016",
+    "ACC027",
+    "ACC006",
+    1626282,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": "REJECTED",
+   "balances": {
+    "ACC006": 4462068,
+    "ACC027": 1626283,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:funds_edge:16",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00017",
+    "ACC027",
+    "ACC016",
+    1626283,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": "REJECTED",
+   "balances": {
+    "ACC016": 1453529,
+    "ACC027": 1626283,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:funds_edge:17",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00018",
+    "ACC027",
+    "ACC025",
+    1626282,
+    "EUR",
+    "2026-01-08",
+    "SEPA"
+   ],
+   "setup": [],
+   "expected": "REJECTED",
+   "balances": {
+    "ACC025": 4684157,
+    "ACC027": 1626283,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:funds_edge:18",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00019",
+    "ACC027",
+    "ACC047",
+    1626283,
+    "EUR",
+    "2026-01-08",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": "REJECTED",
+   "balances": {
+    "ACC027": 1626283,
+    "ACC047": 845617,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:funds_edge:19",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00020",
+    "ACC027",
+    "ACC002",
+    1626282,
+    "EUR",
+    "2026-01-08",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": "REJECTED",
+   "balances": {
+    "ACC002": 992212,
+    "ACC027": 1626283,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:funds_edge:20",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00021",
+    "ACC027",
+    "ACC021",
+    1626208,
+    "EUR",
+    "2026-01-08",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": "REJECTED",
+   "balances": {
+    "ACC021": 4645814,
+    "ACC027": 1626283,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:funds_edge:21",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00022",
+    "ACC027",
+    "ACC031",
+    1626133,
+    "EUR",
+    "2026-01-08",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": "REJECTED",
+   "balances": {
+    "ACC027": 1626283,
+    "ACC031": 4698499,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:funds_edge:22",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00023",
+    "ACC027",
+    "ACC048",
+    1626132,
+    "EUR",
+    "2026-01-08",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": "REJECTED",
+   "balances": {
+    "ACC027": 1626283,
+    "ACC048": 4571614,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:funds_edge:23",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00024",
+    "ACC027",
+    "ACC042",
+    1626283,
+    "EUR",
+    "2026-01-08",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": "POSTED",
+   "balances": {
+    "ACC027": 0,
+    "ACC042": 4139098,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:funds_edge:24",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00025",
+    "ACC027",
+    "ACC017",
+    1626282,
+    "EUR",
+    "2026-01-08",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": "POSTED",
+   "balances": {
+    "ACC017": 6346459,
+    "ACC027": 1,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:funds_edge:25",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00026",
+    "ACC027",
+    "ACC002",
+    1626278,
+    "EUR",
+    "2026-01-08",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": "POSTED",
+   "balances": {
+    "ACC002": 7981839,
+    "ACC027": 5,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:funds_edge:26",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00027",
+    "ACC027",
+    "ACC010",
+    1626273,
+    "EUR",
+    "2026-01-08",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": "POSTED",
+   "balances": {
+    "ACC010": 2817877,
+    "ACC027": 10,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:funds_edge:27",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00028",
+    "ACC027",
+    "ACC037",
+    1626272,
+    "EUR",
+    "2026-01-08",
+    "INSTANT"
+   ],
+   "setup": [],
+   "expected": "POSTED",
+   "balances": {
+    "ACC027": 11,
+    "ACC037": 2579793,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:cross_currency:28",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00029",
+    "ACC027",
+    "ACC048",
+    123457,
+    "EUR",
+    "2026-01-09",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": "POSTED",
+   "balances": {
+    "ACC027": 1502517,
+    "ACC048": 4678039,
+    "FEES-EUR": 309,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:cross_currency:29",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00030",
+    "ACC027",
+    "ACC036",
+    123457,
+    "EUR",
+    "2026-01-09",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": "POSTED",
+   "balances": {
+    "ACC027": 1502517,
+    "ACC036": 2196438,
+    "FEES-EUR": 309,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:cross_currency:30",
+   "proc": "post_payment",
+   "args": [
+    "BPOS00031",
+    "ACC027",
+    "ACC016",
+    123457,
+    "EUR",
+    "2026-01-09",
+    "SWIFT"
+   ],
+   "setup": [],
+   "expected": "POSTED",
+   "balances": {
+    "ACC016": 1587667,
+    "ACC027": 1502517,
+    "FEES-EUR": 309,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:random:0",
+   "proc": "post_payment",
+   "args": [
+    "RPOS00001",
+    "ACC030",
+    "ACC036",
+    26449,
+    "USD",
+    "2026-01-13",
+    "INSTANT"
+   ],
+   "setup": [
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00002",
+      "ACC033",
+      "ACC023",
+      65196,
+      "GBP",
+      "2026-01-09",
+      "SWIFT"
+     ]
+    },
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00003",
+      "ACC038",
+      "ACC003",
+      100000,
+      "PLN",
+      "2026-01-10",
+      "SEPA"
+     ]
+    },
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00004",
+      "ACC048",
+      "ACC039",
+      53055,
+      "GBP",
+      "2026-01-20",
+      "SWIFT"
+     ]
+    }
+   ],
+   "expected": "POSTED",
+   "balances": {
+    "ACC003": 1878531,
+    "ACC023": 2495090,
+    "ACC030": 4802577,
+    "ACC033": 2463741,
+    "ACC036": 1772151,
+    "ACC038": 2689881,
+    "ACC039": 1491827,
+    "ACC048": 4518409,
+    "FEES-EUR": 0,
+    "FEES-GBP": 313,
+    "FEES-PLN": 50,
+    "FEES-USD": 26
+   }
+  },
+  {
+   "id": "post_payment:random:1",
+   "proc": "post_payment",
+   "args": [
+    "RPOS00005",
+    "ACC003",
+    "ACC001",
+    211923,
+    "GBP",
+    "2026-02-12",
+    "INSTANT"
+   ],
+   "setup": [
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00006",
+      "ACC037",
+      "ACC009",
+      100000,
+      "GBP",
+      "2026-01-08",
+      "SWIFT"
+     ]
+    },
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00007",
+      "ACC018",
+      "ACC020",
+      6845,
+      "PLN",
+      "2026-01-13",
+      "SWIFT"
+     ]
+    },
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00008",
+      "ACC008",
+      "ACC025",
+      4764,
+      "USD",
+      "2026-01-09",
+      "SEPA"
+     ]
+    }
+   ],
+   "expected": "POSTED",
+   "balances": {
+    "ACC001": 2111403,
+    "ACC003": 1646623,
+    "ACC008": 1740057,
+    "ACC009": 1946229,
+    "ACC018": 959987,
+    "ACC020": 4952998,
+    "ACC025": 4687901,
+    "ACC037": 1077635,
+    "FEES-EUR": 0,
+    "FEES-GBP": 462,
+    "FEES-PLN": 150,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:random:2",
+   "proc": "post_payment",
+   "args": [
+    "RPOS00009",
+    "ACC026",
+    "ACC026",
+    6238,
+    "GBP",
+    "2026-01-31",
+    "SEPA"
+   ],
+   "setup": [
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00010",
+      "ACC040",
+      "ACC033",
+      16280,
+      "EUR",
+      "2026-01-05",
+      "SEPA"
+     ]
+    },
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00011",
+      "ACC018",
+      "ACC024",
+      100000,
+      "PLN",
+      "2026-01-18",
+      "SWIFT"
+     ]
+    },
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00012",
+      "ACC039",
+      "ACC044",
+      100000,
+      "GBP",
+      "2026-01-21",
+      "INSTANT"
+     ]
+    }
+   ],
+   "expected": "POSTED",
+   "balances": {
+    "ACC018": 866732,
+    "ACC024": 2850955,
+    "ACC026": 1324561,
+    "ACC033": 2543134,
+    "ACC039": 1338672,
+    "ACC040": 4057554,
+    "ACC044": 1317370,
+    "FEES-EUR": 0,
+    "FEES-GBP": 100,
+    "FEES-PLN": 250,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:random:3",
+   "proc": "post_payment",
+   "args": [
+    "RPOS00013",
+    "ACC031",
+    "ACC045",
+    4574,
+    "PLN",
+    "2026-01-12",
+    "SWIFT"
+   ],
+   "setup": [
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00014",
+      "ACC015",
+      "ACC038",
+      100000,
+      "USD",
+      "2026-01-12",
+      "SWIFT"
+     ]
+    },
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00015",
+      "ACC021",
+      "ACC030",
+      11681,
+      "USD",
+      "2026-01-22",
+      "SEPA"
+     ]
+    }
+   ],
+   "expected": "POSTED",
+   "balances": {
+    "ACC015": 3004364,
+    "ACC021": 4634133,
+    "ACC030": 4840733,
+    "ACC031": 4693775,
+    "ACC038": 3191921,
+    "ACC045": 1328994,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 150,
+    "FEES-USD": 250
+   }
+  },
+  {
+   "id": "post_payment:random:4",
+   "proc": "post_payment",
+   "args": [
+    "RPOS00016",
+    "ACC023",
+    "ACC008",
+    8293,
+    "PLN",
+    "2026-02-12",
+    "INSTANT"
+   ],
+   "setup": [
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00017",
+      "ACC002",
+      "ACC047",
+      65813,
+      "PLN",
+      "2026-01-05",
+      "INSTANT"
+     ]
+    },
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00018",
+      "ACC037",
+      "ACC025",
+      18603,
+      "GBP",
+      "2026-01-10",
+      "SEPA"
+     ]
+    },
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00019",
+      "ACC021",
+      "ACC041",
+      12369,
+      "USD",
+      "2026-01-11",
+      "SWIFT"
+     ]
+    }
+   ],
+   "expected": "POSTED",
+   "balances": {
+    "ACC002": 926333,
+    "ACC008": 1746864,
+    "ACC021": 4633295,
+    "ACC023": 2157067,
+    "ACC025": 4702760,
+    "ACC037": 1159282,
+    "ACC041": 3946154,
+    "ACC047": 911430,
+    "FEES-EUR": 0,
+    "FEES-GBP": 0,
+    "FEES-PLN": 76,
+    "FEES-USD": 150
+   }
+  },
+  {
+   "id": "post_payment:random:5",
+   "proc": "post_payment",
+   "args": [
+    "RPOS00020",
+    "ACC039",
+    "ACC008",
+    410723,
+    "GBP",
+    "2026-01-22",
+    "SWIFT"
+   ],
+   "setup": [
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00021",
+      "ACC040",
+      "ACC044",
+      100000,
+      "EUR",
+      "2026-01-08",
+      "SEPA"
+     ]
+    },
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00022",
+      "ACC038",
+      "ACC020",
+      48605,
+      "PLN",
+      "2026-01-19",
+      "INSTANT"
+     ]
+    },
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00023",
+      "ACC024",
+      "ACC006",
+      14159,
+      "GBP",
+      "2026-01-15",
+      "INSTANT"
+     ]
+    }
+   ],
+   "expected": "POSTED",
+   "balances": {
+    "ACC006": 4476227,
+    "ACC008": 2270341,
+    "ACC020": 4963402,
+    "ACC024": 2817172,
+    "ACC038": 2741277,
+    "ACC039": 1027022,
+    "ACC040": 3973784,
+    "ACC044": 1301622,
+    "FEES-EUR": 50,
+    "FEES-GBP": 1041,
+    "FEES-PLN": 49,
+    "FEES-USD": 0
+   }
+  },
+  {
+   "id": "post_payment:random:6",
+   "proc": "post_payment",
+   "args": [
+    "RPOS00024",
+    "ACC046",
+    "ACC039",
+    425099,
+    "EUR",
+    "2026-02-11",
+    "SEPA"
+   ],
+   "setup": [
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00025",
+      "ACC024",
+      "ACC013",
+      1555,
+      "GBP",
+      "2026-01-24",
+      "SEPA"
+     ]
+    },
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00026",
+      "ACC032",
+      "ACC011",
+      56188,
+      "USD",
+      "2026-01-13",
+      "INSTANT"
+     ]
+    },
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00027",
+      "ACC008",
+      "ACC013",
+      11488,
+      "USD",
+      "2026-01-14",
+      "SWIFT"
+     ]
+    }
+   ],
+   "expected": "POSTED",
+   "balances": {
+    "ACC008": 1733183,
+    "ACC011": 601103,
+    "ACC013": 554347,
+    "ACC024": 2829790,
+    "ACC032": 4730285,
+    "ACC039": 1808203,
+    "ACC046": 1681022,
+    "FEES-EUR": 213,
+    "FEES-GBP": 0,
+    "FEES-PLN": 0,
+    "FEES-USD": 206
+   }
+  },
+  {
+   "id": "post_payment:random:7",
+   "proc": "post_payment",
+   "args": [
+    "RPOS00028",
+    "ACC045",
+    "ACC017",
+    25795,
+    "EUR",
+    "2026-01-15",
+    "INSTANT"
+   ],
+   "setup": [
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00029",
+      "ACC033",
+      "ACC023",
+      70965,
+      "GBP",
+      "2026-01-18",
+      "INSTANT"
+     ]
+    },
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00030",
+      "ACC026",
+      "ACC018",
+      54534,
+      "GBP",
+      "2026-01-06",
+      "INSTANT"
+     ]
+    },
+    {
+     "proc": "post_payment",
+     "args": [
+      "RPOS00031",
+      "ACC023",
+      "ACC005",
+      3660,
+      "PLN",
+      "2026-01-13",
+      "SEPA"
+     ]
+    }
+   ],
+   "expected": "POSTED",
+   "balances": {
+    "ACC005": 842549,
+    "ACC017": 4745972,
+    "ACC018": 1242781,
+    "ACC023": 2523593,
+    "ACC026": 1269972,
+    "ACC033": 2458064,
+    "ACC045": 1302109,
+    "FEES-EUR": 26,
+    "FEES-GBP": 126,
+    "FEES-PLN": 0,
+    "FEES-USD": 0
+   }
+  }
+ ]
+}

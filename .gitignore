@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+artifacts/
+java/target/
+web/node_modules/
+web/dist/
+*.tsbuildinfo
+.venv/

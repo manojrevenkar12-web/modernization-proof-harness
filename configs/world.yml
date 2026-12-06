@@ -1,0 +1,65 @@
+# The legacy estate's data and the traffic it sees. Everything is generated from this file and a seed.
+start_date: "2026-01-05"
+currencies: [EUR, USD, GBP, PLN]
+customer_accounts: 48
+opening_balance: [50000, 5000000]     # minor units
+dormant_share: 0.15                   # accounts that never moved (last_activity is null)
+sanctioned_holders: 3                 # customer accounts whose holder is on the sanctions list
+holder_name_styles:                   # how the sanctioned holders' names are typed in the account master
+  dev: [case]                         # e.g. "maria Rossi" against "MARIA ROSSI" on the list
+  heldout: [case, spacing]            # also "Maria  Rossi" with a double space
+channels: [SEPA, SWIFT, INSTANT]
+fee_tiers:                            # per channel: [min, max, bps, fee_min, fee_max]; max null = no bound
+  SEPA:    [[0, 100000, 0, 0, 0], [100000, 1000000, 5, 20, 500], [1000000, null, 3, 300, 2500]]
+  SWIFT:   [[0, 500000, 25, 150, 1500], [500000, null, 15, 1200, 6000]]
+  INSTANT: [[0, 1500000, 10, 10, 900]]
+fx:
+  base_rates: {EUR_USD: 1.0842, EUR_GBP: 0.8537, EUR_PLN: 4.3125, USD_GBP: 0.7874, USD_PLN: 3.9776, GBP_PLN: 5.0516}
+  change_every_days: 7
+  drift: 0.004
+
+# Production-like traffic: what the dual run replays before cutover, and what the month after cutover looks like.
+stream:
+  days: 30
+  payments_per_day: 30
+  amount_lognormal: [10.5, 1.4]       # minor units
+  retry_share: 0.02                   # a client re-sends the same message id
+  name_variant_share: 0.25            # creditor names typed with other case or spacing (sanctions screening)
+  reversal_share: 0.03
+  hold_decision_share: 0.6            # held payments released or rejected the next day
+  statements_per_day: 2
+  dormant_check_every_days: 7
+  interest_runs_per_week: 3           # held-out estate only
+  top_counterparty_runs_per_day: 2    # held-out estate only
+
+# Which procedures are in scope, and the converter faults each can suffer.
+# Development estate: the procedures and fault kinds the harness was built against.
+# Held-out estate: two new procedures and fault kinds never seen while building, run once.
+estate:
+  dev:
+    procedures:
+      calc_fee: [tier_boundary, half_even_rounding]
+      convert_amount: [half_even_rounding, rate_date_exclusive]
+      post_payment: [no_idempotency, case_sensitive_match, fee_not_in_funds_check, non_atomic_writes]
+      reverse_payment: [window_off_by_one, fee_not_reversed]
+      update_status: [no_state_machine]
+      settle_batch: [total_across_currencies, value_date_exclusive]
+      account_statement: [unstable_tie_order, end_date_exclusive]
+      daily_position: [principal_only]
+      dormant_accounts: [missing_field_as_null, window_off_by_one]
+  heldout:
+    procedures:
+      calc_fee: [tier_boundary, half_even_rounding]
+      convert_amount: [half_even_rounding, rate_date_exclusive]
+      post_payment: [no_idempotency, case_sensitive_match, fee_not_in_funds_check, non_atomic_writes, whitespace_not_collapsed]
+      reverse_payment: [window_off_by_one, fee_not_reversed]
+      update_status: [no_state_machine]
+      settle_batch: [total_across_currencies, value_date_exclusive]
+      account_statement: [unstable_tie_order, end_date_exclusive]
+      daily_position: [principal_only]
+      dormant_accounts: [missing_field_as_null, window_off_by_one]
+      interest_accrual: [daily_rounding, act_360]
+      top_counterparties: [unstable_tie_order, reversed_included]
+
+modelling:
+  production_payments_per_day: 40000   # projection for the data-model comparison only; a mid-size bank's payment hub

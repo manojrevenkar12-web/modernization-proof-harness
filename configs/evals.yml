@@ -1,0 +1,92 @@
+# Pre-registered claims, written after the development run and before the held-out run.
+# Each reads a number from the report by dotted path; "ratio_to" divides it by another number first.
+# Means are over the five samples; "hi"/"lo" are the ends of a 95% t-interval over those samples.
+# The held-out estate adds three things the harness never saw while it was built: names that differ by spacing,
+# an interest accrual and a counterparty ranking (two procedures and four new fault kinds).
+checks:
+  # --- the reference conversion
+  - id: reference_is_equivalent
+    owner: harness
+    claim: The reference conversion gives the legacy result on every characterisation case
+    metric: reference_mismatches
+    op: le
+    value: 0
+
+  # --- what reaches production
+  - id: few_faults_escape
+    owner: harness
+    claim: Fewer than one converter fault a sample reaches production through the harness
+    metric: designs.harness.faults_escaped.mean
+    op: lt
+    value: 1
+  - id: fewer_escapes_than_ai_alone
+    owner: harness
+    claim: Fewer faults escape than with the AI conversion shipped after a glance (whole interval below zero)
+    metric: paired.faults_escaped_vs_ai_alone.hi
+    op: lt
+    value: 0
+  - id: no_more_escapes_than_manual
+    owner: harness
+    claim: No more faults escape than with today's manual rewrite, on average
+    metric: paired.faults_escaped_vs_manual_rewrite.mean
+    op: le
+    value: 0
+  - id: few_incidents
+    owner: harness
+    claim: At most one incident a sample in the month after cutover
+    metric: designs.harness.incident_faults.mean
+    op: le
+    value: 1
+
+  # --- what it costs
+  - id: faster_than_manual
+    owner: harness
+    claim: Engineering hours to cutover are lower than the manual rewrite (whole interval below zero)
+    metric: paired.hours_to_cutover_vs_manual_rewrite.hi
+    op: lt
+    value: 0
+  - id: cheaper_overall_than_ai_alone
+    owner: harness
+    claim: Counting incident hours, the harness costs less than shipping the AI conversion after a glance
+    metric: paired.cost_eur_vs_ai_alone.mean
+    op: lt
+    value: 0
+
+  # --- which gates earn their place
+  - id: boundary_beats_random
+    owner: tests
+    claim: Cases aimed at what the SQL analysis found expose more of the possible faults than random cases
+    metric: power.boundary.mean
+    compare: power.random.mean
+    op: gt
+  - id: boundary_beats_uat
+    owner: tests
+    claim: They expose at least half again as many as today's hand-written acceptance tests
+    metric: power.boundary.mean
+    ratio_to: power.uat.mean
+    op: ge
+    value: 1.5
+  - id: crash_tests_matter
+    owner: tests
+    claim: Without failure injection, more faults escape (half-finished writes pass every other test)
+    metric: paired.harness_no_crash_tests.faults_escaped.mean
+    op: gt
+    value: 0
+  - id: random_alone_is_not_enough
+    owner: tests
+    claim: With random cases alone, more faults escape
+    metric: paired.harness_random_tests_only.faults_escaped.mean
+    op: gt
+    value: 0
+  - id: fix_loop_saves_hours
+    owner: agent
+    claim: Without the agent's fix loop, people spend more hours to reach cutover
+    metric: paired.harness_no_fix_loop.hours_to_cutover.mean
+    op: gt
+    value: 0
+  - id: dual_run_finds_a_third
+    owner: dual_run
+    claim: A month of dual-run traffic alone would expose at least a third of the possible faults
+    metric: power.dual_run.mean
+    op: ge
+    value: 0.33

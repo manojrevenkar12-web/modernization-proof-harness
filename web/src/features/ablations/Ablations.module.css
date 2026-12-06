@@ -1,0 +1,13 @@
+.wrap { display: grid; gap: var(--s-4); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: var(--s-4); }
+.fig { margin: 0; padding: var(--s-4) var(--s-5); background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius); display: grid; gap: var(--s-3); }
+.fig figcaption { font-weight: 600; }
+.fig ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
+.fig li { display: grid; grid-template-columns: 190px 1fr 56px; align-items: center; gap: var(--s-3); font-size: var(--t-small); }
+.label { color: var(--ink-2); }
+.axis { height: 16px; display: flex; align-items: center; border-left: 1px solid var(--rule-strong); }
+.bar { height: 12px; border-radius: 0 4px 4px 0; min-width: 2px; }
+.bar[data-dir="worse"] { background: var(--g-escaped); background-image: repeating-linear-gradient(135deg, rgba(255,255,255,0.45) 0 2px, transparent 2px 6px); }
+.bar[data-dir="better"] { background: var(--harness); }
+.bar[data-dir="same"] { background: var(--rule-strong); }
+.value { text-align: right; font-weight: 600; }

@@ -1,0 +1,14 @@
+.wrap { display: grid; gap: var(--s-3); }
+.lead, .empty { color: var(--ink-2); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--s-4); }
+.card { background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius); padding: var(--s-4) var(--s-5); display: grid; gap: var(--s-3); align-content: start; }
+.chosen { border-color: var(--harness); box-shadow: inset 0 4px 0 var(--harness); }
+.card header { display: grid; gap: 2px; }
+.note { color: var(--ink-3); font-size: var(--t-small); }
+.card dl { margin: 0; display: grid; gap: var(--s-2); }
+.card dl div { display: flex; justify-content: space-between; gap: var(--s-3); font-size: var(--t-small); border-bottom: 1px solid var(--rule); padding-bottom: var(--s-1); }
+.card dt { color: var(--ink-2); }
+.card dd { margin: 0; font-weight: 600; }
+.warn dd { color: var(--g-escaped); }
+.warn dd::before { content: "⚠ "; }
+.tx { font-size: var(--t-small); color: var(--ink-3); }

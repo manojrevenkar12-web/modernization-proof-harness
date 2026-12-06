@@ -1,0 +1,37 @@
+seeds:
+  dev: [1, 2, 3, 4, 5]
+  heldout: [101, 102, 103, 104, 105]
+
+primary: harness
+
+base: &harness
+  converter: ai          # ai | human
+  review: none           # none | quick | human
+  tests: [boundary, random]   # boundary: cases aimed at what the SQL analysis found; random: ordinary inputs
+  crash_tests: true      # failure injection part-way through procedures that write more than once
+  fix_loop: true         # an agent re-converts a procedure whose characterisation tests fail
+  dual_run: true         # a month of production-like traffic through both, compared call by call, before cutover
+
+designs:
+  manual_rewrite:        # today: engineers rewrite each procedure, review it and run hand-written acceptance tests
+    converter: human
+    review: human
+    tests: [uat]
+    crash_tests: false
+    fix_loop: false
+    dual_run: false
+  ai_alone:              # the converter's output, glanced at and shipped
+    converter: ai
+    review: quick
+    tests: []
+    crash_tests: false
+    fix_loop: false
+    dual_run: false
+  harness: *harness
+
+ablations:
+  harness_random_tests_only: {tests: [random]}
+  harness_boundary_only: {tests: [boundary]}
+  harness_no_crash_tests: {crash_tests: false}
+  harness_no_fix_loop: {fix_loop: false}
+  harness_no_dual_run: {dual_run: false}
